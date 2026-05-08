@@ -1,0 +1,3756 @@
+﻿============================================================
+GRASS FEELING ENGINE - TEXTURE REGISTRY
+Dùng file này để tạo Block ID không dính dáng MC
+============================================================
+
+[BLOCK TEXTURES]
+------------------------------------------------------------
+acacia_door_bottom
+acacia_door_top
+acacia_leaves
+acacia_log
+acacia_log_top
+acacia_planks
+acacia_sapling
+acacia_trapdoor
+activator_rail
+activator_rail_on
+allium
+amethyst_block
+amethyst_cluster
+an
+ancient_debris_side
+ancient_debris_top
+andesite
+anvil
+anvil_bottom
+anvil_top
+as
+attached_melon_stem
+attached_pumpkin_stem
+azalea_leaves
+azalea_leaves2
+azalea_plant
+azalea_side
+azalea_top
+azure_bluet
+bamboo_block
+bamboo_block_top
+bamboo_button
+bamboo_door_bottom
+bamboo_door_top
+bamboo_large_leaves
+bamboo_mosaic
+bamboo_planks
+bamboo_singleleaf
+bamboo_small_leaves
+bamboo_stage0
+bamboo_stalk
+bamboo_trapdoor
+barrel_bottom
+barrel_side
+barrel_top
+barrel_top_open
+basalt_side
+basalt_top
+beacon
+bedrock
+bee_nest_bottom
+bee_nest_front
+bee_nest_front_honey
+bee_nest_side
+bee_nest_top
+beehive_end
+beehive_front
+beehive_front_honey
+beehive_side
+beetroots_stage0
+beetroots_stage1
+beetroots_stage2
+beetroots_stage3
+bell_bottom
+big_dripleaf_side
+big_dripleaf_stem
+big_dripleaf_tip
+big_dripleaf_top
+birch_door_bottom
+birch_door_top
+birch_leaves
+birch_log
+birch_log_top
+birch_planks
+birch_sapling
+birch_trapdoor
+black_candle
+black_candle_lit
+black_concrete
+black_concrete_powder
+black_glazed_terracotta
+black_shulker_box
+black_stained_glass
+black_stained_glass_pane_top
+black_stained_glass_seams
+black_terracotta
+black_wool
+blackstone
+blackstone_top
+blast_furnace_front
+blast_furnace_front_on
+blast_furnace_front2
+blast_furnace_side
+blast_furnace_top
+blinky
+blinky2
+blue_candle
+blue_candle_lit
+blue_concrete
+blue_concrete_powder
+blue_glazed_terracotta
+blue_ice
+blue_orchid
+blue_shulker_box
+blue_stained_glass
+blue_stained_glass_pane_top
+blue_stained_glass_seams
+blue_terracotta
+blue_wool
+bn
+bone_block_side
+bone_block_top
+bookshelf
+brain_coral
+brain_coral_block
+brain_coral_fan
+branches
+brewing_stand
+brewing_stand_base
+bricks
+brown_candle
+brown_candle_lit
+brown_concrete
+brown_concrete_powder
+brown_glazed_terracotta
+brown_mushroom
+brown_mushroom_block
+brown_shulker_box
+brown_stained_glass
+brown_stained_glass_pane_top
+brown_stained_glass_seams
+brown_terracotta
+brown_wool
+bubble_coral
+bubble_coral_block
+bubble_coral_fan
+budding_amethyst
+bush
+cactus_bottom
+cactus_flower
+cactus_side
+cactus_top
+cake_bottom
+cake_inner
+cake_side
+cake_top
+calcite
+campfire_fire
+campfire_log
+campfire_log_lit
+campfire_log_unlit
+candle
+candle_lit
+candleflame
+carrots_stage0
+carrots_stage1
+carrots_stage2
+carrots_stage3
+cartography_table_side1
+cartography_table_side2
+cartography_table_side3
+cartography_table_side4
+cartography_table_top
+carved_pumpkin
+carved_pumpkin_top
+catalyst_sides
+cauldron_bottom
+cauldron_bottom_hot
+cauldron_inner
+cauldron_side
+cauldron_side_hot
+cauldron_top
+cauldron_water
+cave_vines
+cave_vines_lit
+cave_vines_plant
+cave_vines_plant_lit
+chain
+chain_command_block_back
+chain_command_block_conditional
+chain_command_block_front
+chain_command_block_side
+cherry_door_bottom
+cherry_door_top
+cherry_leaves
+cherry_log
+cherry_log_top
+cherry_planks
+cherry_sapling
+cherry_trapdoor
+chipped_anvil_top
+chiseled_bookshelf_empty
+chiseled_bookshelf_occupied
+chiseled_bookshelf_occupied2
+chiseled_bookshelf_side
+chiseled_bookshelf_top
+chiseled_copper
+chiseled_deepslate
+chiseled_nether_bricks
+chiseled_polished_blackstone
+chiseled_quartz_block
+chiseled_quartz_block_top
+chiseled_red_sandstone
+chiseled_resin_bricks
+chiseled_sandstone
+chiseled_stone_bricks
+chiseled_tuff
+chiseled_tuff_bricks
+chiseled_tuff_bricks_top
+chiseled_tuff_top
+chorus_flower
+chorus_flower_dead
+chorus_plant
+clay
+closed_eyeblossom
+cn
+coal_block
+coal_ore
+coarse_dirt
+cobbled_deepslate
+cobblestone
+cobweb
+cocoa_stage0
+cocoa_stage1
+cocoa_stage2
+command_block_back
+command_block_conditional
+command_block_front
+command_block_side
+comparator
+comparator_glow
+comparator_on
+comparator_on_glow
+composter_bottom
+composter_compost
+composter_ready
+composter_side
+composter_top
+conduit
+copper_bars
+copper_bars_top
+copper_block
+copper_bulb
+copper_bulb_lit
+copper_bulb_lit_powered
+copper_bulb_lit_powered2
+copper_bulb_lit2
+copper_bulb_powered
+copper_bulb_powered2
+copper_bulb2
+copper_chain
+copper_door_bottom
+copper_door_top
+copper_fire_flame
+copper_grate
+copper_grate2
+copper_lantern
+copper_ore
+copper_torch
+copper_trapdoor
+cornflower
+cracked_deepslate_bricks
+cracked_deepslate_tiles
+cracked_nether_bricks
+cracked_polished_blackstone_bricks
+cracked_stone_bricks
+crafter_bottom
+crafter_door
+crafter_east
+crafter_east_triggered
+crafter_north
+crafter_south
+crafter_south_triggered
+crafter_top
+crafter_top_crafting
+crafter_top_triggered
+crafter_west
+crafter_west_triggered
+crafting_table_front
+crafting_table_side
+crafting_table_top
+creaking_heart
+creaking_heart_active
+creaking_heart_top
+creaking_heart_top_active
+crimson_door_bottom
+crimson_door_top
+crimson_fungus
+crimson_nylium
+crimson_nylium_side
+crimson_planks
+crimson_roots
+crimson_roots_pot
+crimson_stem
+crimson_stem_top
+crimson_trapdoor
+crying_obsidian
+crying_obsidian_top
+cs
+cut_copper
+cut_red_sandstone
+cut_sandstone
+cyan_candle
+cyan_candle_lit
+cyan_concrete
+cyan_concrete_powder
+cyan_glazed_terracotta
+cyan_shulker_box
+cyan_stained_glass
+cyan_stained_glass_pane_top
+cyan_stained_glass_seams
+cyan_terracotta
+cyan_wool
+damaged_anvil_top
+dandelion
+dark_oak_door_bottom
+dark_oak_door_top
+dark_oak_leaves
+dark_oak_log
+dark_oak_log_top
+dark_oak_planks
+dark_oak_sapling
+dark_oak_trapdoor
+dark_prismarine
+daylight_detector_inverted_top
+daylight_detector_side
+daylight_detector_top
+dead_brain_coral
+dead_brain_coral_block
+dead_brain_coral_fan
+dead_bubble_coral
+dead_bubble_coral_block
+dead_bubble_coral_fan
+dead_bush
+dead_fire_coral
+dead_fire_coral_block
+dead_fire_coral_fan
+dead_horn_coral
+dead_horn_coral_block
+dead_horn_coral_fan
+dead_pickle
+dead_tube_coral
+dead_tube_coral_block
+dead_tube_coral_fan
+debug
+debug2
+deepslate
+deepslate_bricks
+deepslate_coal_ore
+deepslate_coal_ore_top
+deepslate_copper_ore
+deepslate_copper_ore_top
+deepslate_diamond_ore
+deepslate_diamond_ore_top
+deepslate_emerald_ore
+deepslate_emerald_ore_top
+deepslate_gold_ore
+deepslate_gold_ore_top
+deepslate_iron_ore
+deepslate_iron_ore_top
+deepslate_lapis_ore
+deepslate_lapis_ore_top
+deepslate_redstone_ore
+deepslate_redstone_ore_top
+deepslate_tiles
+deepslate_top
+destroy_stage_0
+destroy_stage_1
+destroy_stage_2
+destroy_stage_3
+destroy_stage_4
+destroy_stage_5
+destroy_stage_6
+destroy_stage_7
+destroy_stage_8
+destroy_stage_9
+detector_rail
+detector_rail_on
+diamond_block
+diamond_ore
+dim_fire_0
+diorite
+dirt
+dirt_path_side
+dirt_path_top
+dispenser_front
+dispenser_front_vertical
+dn
+dragon_egg
+dried_kelp_bottom
+dried_kelp_side
+dried_kelp_top
+dripstone_block
+dropper_front
+dropper_front_vertical
+ds
+emerald_block
+emerald_ore
+en
+enchanting_table_side
+enchanting_table_top
+end_portal_frame_eye
+end_portal_frame_side
+end_portal_frame_top
+end_rod
+end_stone
+end_stone_bricks
+exposed_chiseled_copper
+exposed_copper
+exposed_copper_bars
+exposed_copper_bars_top
+exposed_copper_bulb
+exposed_copper_bulb_lit
+exposed_copper_bulb_lit_powered
+exposed_copper_bulb_lit_powered2
+exposed_copper_bulb_lit2
+exposed_copper_bulb_powered
+exposed_copper_bulb_powered2
+exposed_copper_bulb2
+exposed_copper_chain
+exposed_copper_door_bottom
+exposed_copper_door_top
+exposed_copper_grate
+exposed_copper_grate2
+exposed_copper_lantern
+exposed_copper_trapdoor
+exposed_cut_copper
+exposed_lightning_rod
+farmland
+farmland_damp
+farmland_moist
+fern
+fire_0
+fire_1
+fire_coral
+fire_coral_block
+fire_coral_fan
+firefly_bush
+firefly_bush_e
+firefly_bush_tall
+flame
+fletching_table_front
+fletching_table_side
+fletching_table_top
+flower_pot
+flowering_azalea_leaves
+flowering_azalea_side
+flowering_azalea_top
+fn
+frogspawn
+frosted_ice_0
+frosted_ice_1
+frosted_ice_2
+frosted_ice_3
+fs
+furnace_front
+furnace_front_on
+furnace_side
+furnace_top
+gilded_blackstone
+glass
+glass_pane
+glass_pane_top
+glass_seams
+glow_item_frame
+glow_lichen
+glowstone
+gn
+gold_block
+gold_ore
+granite
+grass
+grass_block_side
+grass_block_side_overlay
+grass_block_snow
+grass_block_snow_overlay
+grass_block_top
+grass_path_side
+grass_path_top
+gravel
+gray_candle
+gray_candle_lit
+gray_concrete
+gray_concrete_powder
+gray_glazed_terracotta
+gray_shulker_box
+gray_stained_glass
+gray_stained_glass_pane_top
+gray_stained_glass_seams
+gray_terracotta
+gray_wool
+green_candle
+green_candle_lit
+green_concrete
+green_concrete_powder
+green_glazed_terracotta
+green_shulker_box
+green_stained_glass
+green_stained_glass_pane_top
+green_stained_glass_seams
+green_terracotta
+green_wool
+grindstone_pivot
+grindstone_round
+grindstone_side
+gs
+hanging_roots
+hay_block_side
+hay_block_top
+heavy_core
+honey_block_bottom
+honey_block_side
+honey_block_top
+honeycomb_block
+hopper_botttom
+hopper_inside
+hopper_outside
+hopper_pipe
+hopper_top
+horn_coral
+horn_coral_block
+horn_coral_fan
+ice
+iron_bars
+iron_bars_top
+iron_block
+iron_chain
+iron_door_bottom
+iron_door_top
+iron_ore
+iron_trapdoor
+item_frame
+jack_o_lantern
+jack_o_lantern_top
+jigsaw_bottom
+jigsaw_lock
+jigsaw_side
+jigsaw_top
+jukebox_side
+jukebox_top
+jungle_door_bottom
+jungle_door_top
+jungle_leaves
+jungle_log
+jungle_log_top
+jungle_planks
+jungle_sapling
+jungle_trapdoor
+kelp
+kelp_plant
+kelp_surface
+ladder
+lantern
+lapis_block
+lapis_ore
+large_amethyst_bud
+large_fern_bottom
+large_fern_top
+lava_flow
+lava_still
+leaf_litter
+leaf_litter2
+leaf_litter3
+leaf_litter4
+lectern_base
+lectern_bottom
+lectern_front
+lectern_sides
+lectern_top
+lever
+light_blue_candle
+light_blue_candle_lit
+light_blue_concrete
+light_blue_concrete_powder
+light_blue_glazed_terracotta
+light_blue_shulker_box
+light_blue_stained_glass
+light_blue_stained_glass_pane_top
+light_blue_stained_glass_seams
+light_blue_terracotta
+light_blue_wool
+light_gray_candle
+light_gray_candle_lit
+light_gray_concrete
+light_gray_concrete_powder
+light_gray_glazed_terracotta
+light_gray_shulker_box
+light_gray_stained_glass
+light_gray_stained_glass_pane_top
+light_gray_stained_glass_seams
+light_gray_terracotta
+light_gray_wool
+lightning_rod
+lightning_rod_on
+lilac_bottom
+lilac_top
+lily
+lily_of_the_valley
+lily_pad
+lime_candle
+lime_candle_lit
+lime_concrete
+lime_concrete_powder
+lime_glazed_terracotta
+lime_shulker_box
+lime_stained_glass
+lime_stained_glass_pane_top
+lime_stained_glass_seams
+lime_terracotta
+lime_wool
+litter
+lodestone_north
+lodestone_side
+lodestone_top
+loom_bottom
+loom_front
+loom_side
+loom_top
+magenta_candle
+magenta_candle_lit
+magenta_concrete
+magenta_concrete_powder
+magenta_glazed_terracotta
+magenta_shulker_box
+magenta_stained_glass
+magenta_stained_glass_pane_top
+magenta_stained_glass_seams
+magenta_terracotta
+magenta_wool
+magma
+magma_side
+mangrove_door_bottom
+mangrove_door_top
+mangrove_leaves
+mangrove_log
+mangrove_log_top
+mangrove_planks
+mangrove_propagule
+mangrove_propagule_hanging
+mangrove_roots_side
+mangrove_roots_splay
+mangrove_roots_top
+mangrove_trapdoor
+medium_amethyst_bud
+melon_side
+melon_stem
+melon_top
+moss_block
+moss_skirt
+mossy_cobblestone
+mossy_stone_bricks
+mud
+mud_bricks
+muddy_mangrove_roots_side
+muddy_mangrove_roots_top
+mushroom_block_inside
+mushroom_stem
+mycelium_side
+mycelium_side_overlay
+mycelium_top
+nether_bricks
+nether_bricks_post
+nether_gold_ore
+nether_portal
+nether_quartz_ore
+nether_sprouts
+nether_wart_block
+nether_wart_stage0
+nether_wart_stage1
+nether_wart_stage2
+netherite_block
+netherrack
+note_block
+note_block_bottom
+note_block2
+note_block3
+oak_door_bottom
+oak_door_top
+oak_leaves
+oak_log
+oak_log_top
+oak_planks
+oak_sapling
+oak_trapdoor
+observer_back
+observer_back_on
+observer_front
+observer_side
+observer_top
+observer_top_on
+obsidian
+ochre_froglight_side
+open_eyeblossom
+open_eyeblossom_emissive
+orange_candle
+orange_candle_lit
+orange_concrete
+orange_concrete_powder
+orange_glazed_terracotta
+orange_shulker_box
+orange_stained_glass
+orange_stained_glass_pane_top
+orange_stained_glass_seams
+orange_terracotta
+orange_tulip
+orange_wool
+oxeye_daisy
+oxidized_chiseled_copper
+oxidized_copper
+oxidized_copper_bars
+oxidized_copper_bars_top
+oxidized_copper_bulb
+oxidized_copper_bulb_lit
+oxidized_copper_bulb_lit_powered
+oxidized_copper_bulb_lit_powered2
+oxidized_copper_bulb_lit2
+oxidized_copper_bulb_powered
+oxidized_copper_bulb_powered2
+oxidized_copper_bulb2
+oxidized_copper_chain
+oxidized_copper_door_bottom
+oxidized_copper_door_top
+oxidized_copper_grate
+oxidized_copper_grate2
+oxidized_copper_lantern
+oxidized_copper_trapdoor
+oxidized_cut_copper
+oxidized_lightning_rod
+packed_ice
+packed_mud
+pale_hanging_moss
+pale_hanging_moss_tip
+pale_moss_block
+pale_moss_carpet_side_small
+pale_moss_carpet_side_tall
+pale_moss_skirt
+pale_oak_door_bottom
+pale_oak_door_top
+pale_oak_leaves
+pale_oak_log
+pale_oak_log_top
+pale_oak_planks
+pale_oak_sapling
+pale_oak_trapdoor
+pearlescent_froglight_side
+peony_bottom
+peony_top
+pink_candle
+pink_candle_lit
+pink_concrete
+pink_concrete_powder
+pink_glazed_terracotta
+pink_petals
+pink_petals_stem
+pink_shulker_box
+pink_stained_glass
+pink_stained_glass_pane_top
+pink_stained_glass_seams
+pink_terracotta
+pink_tulip
+pink_wool
+piston
+piston_bottom
+piston_inner
+piston_side
+piston_top
+piston_top_sticky
+pitcher_crop_bottom_stage_0
+pitcher_crop_bottom_stage_1
+pitcher_crop_bottom_stage_2
+pitcher_crop_bottom_stage_3
+pitcher_crop_bottom_stage_4
+pitcher_crop_pot_stage_1
+pitcher_crop_pot_stage_2
+pitcher_crop_pot_stage_3
+pitcher_crop_pot_stage_4
+pitcher_crop_pot_stage_5
+pitcher_crop_top_stage_1
+pitcher_crop_top_stage_2
+pitcher_crop_top_stage_3
+pitcher_crop_top_stage_4
+pitcher_foliage
+podzol_side
+podzol_top
+pointed_dripstone_down_base
+pointed_dripstone_down_frustum
+pointed_dripstone_down_middle
+pointed_dripstone_down_tip
+pointed_dripstone_down_tip_merge
+pointed_dripstone_up_base
+pointed_dripstone_up_frustum
+pointed_dripstone_up_middle
+pointed_dripstone_up_tip
+pointed_dripstone_up_tip_merge
+polished_andesite
+polished_andesite_slab
+polished_basalt_side
+polished_basalt_top
+polished_blackstone
+polished_blackstone_bricks
+polished_deepslate
+polished_diorite
+polished_diorite_slab
+polished_granite
+polished_granite_slab
+polished_tuff
+polished_tuff_slab
+poppy
+portal
+potatoes_stage0
+potatoes_stage1
+potatoes_stage2
+potatoes_stage3
+powder_snow_inside
+powered_rail
+powered_rail_on
+prismarine
+prismarine_bricks
+pumpkin_bottom
+pumpkin_side
+pumpkin_stem
+pumpkin_top
+purple_candle
+purple_candle_lit
+purple_concrete
+purple_concrete_powder
+purple_glazed_terracotta
+purple_shulker_box
+purple_stained_glass
+purple_stained_glass_pane_top
+purple_stained_glass_seams
+purple_terracotta
+purple_wool
+purpur_block
+purpur_pillar
+purpur_pillar_top
+quartz_block_bottom
+quartz_block_side
+quartz_block_top
+quartz_bricks
+quartz_pillar
+quartz_pillar_top
+rail
+rail_corner
+rat
+raw_copper_block
+raw_gold_block
+raw_iron_block
+red_candle
+red_candle_lit
+red_concrete
+red_concrete_powder
+red_glazed_terracotta
+red_mushroom
+red_mushroom_block
+red_nether_bricks
+red_sand
+red_sandstone
+red_sandstone_bottom
+red_sandstone_smooth
+red_sandstone_top
+red_sandstone_wall
+red_shulker_box
+red_stained_glass
+red_stained_glass_pane_top
+red_stained_glass_seams
+red_terracotta
+red_tulip
+red_wool
+redstone_block
+redstone_dust_dot
+redstone_dust_dot_off
+redstone_dust_line0
+redstone_dust_line0_off
+redstone_dust_line1
+redstone_dust_line1_off
+redstone_lamp
+redstone_lamp_on
+redstone_ore
+redstone_torch
+redstone_torch_off
+reinforced_deepslate_side
+reinforced_deepslate_top
+repeater
+repeater_on
+repeater_on_glow
+repeating_command_block_back
+repeating_command_block_conditional
+repeating_command_block_front
+repeating_command_block_side
+resin_block
+resin_bricks
+resin_clump
+respawn_anchor
+respawn_anchor_bottom
+respawn_anchor_off
+respawn_anchor_side0
+respawn_anchor_side1
+respawn_anchor_side2
+respawn_anchor_side3
+respawn_anchor_side4
+respawn_anchor_top
+respawn_anchor_top_off
+rooted_dirt
+rose_bush_bottom
+rose_bush_top
+sand
+sandstone
+sandstone_bottom
+sandstone_smooth
+sandstone_top
+sandstone_wall
+scaffolding_bottom
+scaffolding_side
+scaffolding_top
+sculk
+sculk_catalyst_bottom
+sculk_catalyst_side
+sculk_catalyst_side_bloom
+sculk_catalyst_top
+sculk_catalyst_top_bloom
+sculk_sensor_tendril_active
+sculk_sensor_tendril_inactive
+sculk_vein
+sculk_vein2
+sea_lantern
+sea_pickle
+seagrass
+short_dry_grass
+short_grass
+shrieker_mouth
+shrieker_mouth2
+shrieker_skull
+shrieker_skull_top
+shroomlight
+shulker_box
+slime
+slime_block
+slime_core
+small_amethyst_bud
+small_dripleaf_side
+small_dripleaf_stem_bottom
+small_dripleaf_stem_top
+small_dripleaf_top
+smithing_table_front
+smithing_table_side
+smithing_table_top
+smoker_bottom
+smoker_front
+smoker_front_on
+smoker_side
+smoker_top
+smooth_basalt
+smooth_stone
+smooth_stone_slab_side
+sniffer_egg_not_cracked_bottom
+sniffer_egg_not_cracked_east
+sniffer_egg_not_cracked_north
+sniffer_egg_not_cracked_south
+sniffer_egg_not_cracked_top
+sniffer_egg_not_cracked_west
+sniffer_egg_slightly_cracked_bottom
+sniffer_egg_slightly_cracked_east
+sniffer_egg_slightly_cracked_north
+sniffer_egg_slightly_cracked_south
+sniffer_egg_slightly_cracked_top
+sniffer_egg_slightly_cracked_west
+sniffer_egg_very_cracked_bottom
+sniffer_egg_very_cracked_east
+sniffer_egg_very_cracked_north
+sniffer_egg_very_cracked_south
+sniffer_egg_very_cracked_top
+sniffer_egg_very_cracked_west
+snow
+soul_campfire_fire
+soul_campfire_log
+soul_campfire_log_lit
+soul_fire_0
+soul_fire_1
+soul_fire_flame
+soul_lantern
+soul_sand
+soul_soil
+soul_torch
+spawner
+spawner_bottom
+spawner_bottom_dim
+spawner_bottom_fire
+spawner_bottom_soul
+spawner_top
+sponge
+spore_blossom
+spore_blossom_base
+spruce_door_bottom
+spruce_door_top
+spruce_leaves
+spruce_log
+spruce_log_top
+spruce_planks
+spruce_sapling
+spruce_trapdoor
+stone
+stone_bricks
+stonecutter_bottom
+stonecutter_saw
+stonecutter_side
+stonecutter_top
+stripped_acacia_log
+stripped_acacia_log_top
+stripped_bamboo_block
+stripped_bamboo_block_top
+stripped_birch_log
+stripped_birch_log_top
+stripped_cherry_log
+stripped_cherry_log_top
+stripped_crimson_stem
+stripped_crimson_stem_top
+stripped_dark_oak_log
+stripped_dark_oak_log_top
+stripped_jungle_log
+stripped_jungle_log_top
+stripped_mangrove_log
+stripped_mangrove_log_top
+stripped_oak_log
+stripped_oak_log_top
+stripped_pale_oak_log
+stripped_pale_oak_log_top
+stripped_spruce_log
+stripped_spruce_log_top
+stripped_warped_stem
+stripped_warped_stem_top
+structure_block
+structure_block_corner
+structure_block_corner_e
+structure_block_data
+structure_block_data_e
+structure_block_e
+structure_block_load
+structure_block_load_e
+structure_block_save
+structure_block_save_e
+sugar_cane
+sunflower_back
+sunflower_bottom
+sunflower_front
+sunflower_top
+sus_gravel
+sus_sand
+suspicious_gravel_0
+suspicious_gravel_1
+suspicious_gravel_2
+suspicious_gravel_3
+suspicious_sand_0
+suspicious_sand_1
+suspicious_sand_2
+suspicious_sand_3
+sweet_berry_bush_stage0
+sweet_berry_bush_stage1
+sweet_berry_bush_stage2
+sweet_berry_bush_stage3
+tall_dry_grass
+tall_grass_bottom
+tall_grass_top
+tall_seagrass_bottom
+tall_seagrass_emergent
+tall_seagrass_top
+target_side
+target_side_e
+target_top
+target_top_e
+terracotta
+tie
+tie2
+tie3
+tinted_glass
+tinted_glass_seams
+tnt_bottom
+tnt_side
+tnt_top
+torch
+torchflower
+torchflower_crop_stage0
+torchflower_crop_stage1
+trial_spawner_side_active
+trial_spawner_side_active_ominous
+trial_spawner_side_inactive
+trial_spawner_side_inactive_ominous
+trial_spawner_top_ejecting_reward
+trial_spawner_top_inactive
+tripwire
+tripwire_hook
+tripwire2
+tube_coral
+tube_coral_block
+tube_coral_fan
+tuff
+tuff_bricks
+turtle_egg
+turtle_egg_slightly_cracked
+turtle_egg_very_cracked
+twisting_vines
+twisting_vines_plant
+vault_bottom_ominous
+vault_front_ejecting
+vault_front_ejecting_ominous
+vault_front_off
+vault_front_off_ominous
+vault_front_on
+vault_front_on_ominous
+vault_side
+vault_side_ominous
+vault_top_ejecting_ominous
+vault_top_ominous
+verdant_froglight_side
+vine
+warped_door_bottom
+warped_door_top
+warped_fungus
+warped_nylium
+warped_nylium_side
+warped_planks
+warped_roots
+warped_roots_pot
+warped_stem
+warped_stem_top
+warped_stem_top_e
+warped_trapdoor
+warped_wart_block
+water_flow
+water_overlay
+water_still
+waxed_chiseled_copper
+waxed_copper_bars
+waxed_copper_bulb
+waxed_copper_bulb_lit
+waxed_copper_bulb_lit_powered
+waxed_copper_bulb_powered
+waxed_copper_chain
+waxed_copper_door_bottom
+waxed_copper_door_top
+waxed_copper_grate
+waxed_copper_grate2
+waxed_copper_lantern
+waxed_copper_trapdoor
+waxed_exposed_chiseled_copper
+waxed_exposed_copper_bars
+waxed_exposed_copper_bulb
+waxed_exposed_copper_bulb_lit
+waxed_exposed_copper_bulb_lit_powered
+waxed_exposed_copper_bulb_powered
+waxed_exposed_copper_chain
+waxed_exposed_copper_door_bottom
+waxed_exposed_copper_door_top
+waxed_exposed_copper_grate
+waxed_exposed_copper_grate2
+waxed_exposed_copper_lantern
+waxed_exposed_copper_trapdoor
+waxed_exposed_lightning_rod
+waxed_lightning_rod
+waxed_oxidized_chiseled_copper
+waxed_oxidized_copper_bars
+waxed_oxidized_copper_bulb
+waxed_oxidized_copper_bulb_lit
+waxed_oxidized_copper_bulb_lit_powered
+waxed_oxidized_copper_bulb_powered
+waxed_oxidized_copper_chain
+waxed_oxidized_copper_door_bottom
+waxed_oxidized_copper_door_top
+waxed_oxidized_copper_grate
+waxed_oxidized_copper_grate2
+waxed_oxidized_copper_lantern
+waxed_oxidized_copper_trapdoor
+waxed_oxidized_lightning_rod
+waxed_weathered_chiseled_copper
+waxed_weathered_copper_bars
+waxed_weathered_copper_bulb
+waxed_weathered_copper_bulb_lit
+waxed_weathered_copper_bulb_lit_powered
+waxed_weathered_copper_bulb_powered
+waxed_weathered_copper_chain
+waxed_weathered_copper_door_bottom
+waxed_weathered_copper_door_top
+waxed_weathered_copper_grate
+waxed_weathered_copper_grate2
+waxed_weathered_copper_lantern
+waxed_weathered_copper_trapdoor
+waxed_weathered_lightning_rod
+weathered_chiseled_copper
+weathered_copper
+weathered_copper_bars
+weathered_copper_bars_top
+weathered_copper_bulb
+weathered_copper_bulb_lit
+weathered_copper_bulb_lit_powered
+weathered_copper_bulb_lit_powered2
+weathered_copper_bulb_lit2
+weathered_copper_bulb_powered
+weathered_copper_bulb_powered2
+weathered_copper_bulb2
+weathered_copper_chain
+weathered_copper_door_bottom
+weathered_copper_door_top
+weathered_copper_grate
+weathered_copper_grate2
+weathered_copper_lantern
+weathered_copper_trapdoor
+weathered_cut_copper
+weathered_lightning_rod
+weeping_vines
+weeping_vines_plant
+wet_sponge
+wheat_stage0
+wheat_stage1
+wheat_stage2
+wheat_stage3
+wheat_stage4
+wheat_stage5
+wheat_stage6
+wheat_stage7
+white_candle
+white_candle_lit
+white_concrete
+white_concrete_powder
+white_glazed_terracotta
+white_shulker_box
+white_stained_glass
+white_stained_glass_pane_top
+white_stained_glass_seams
+white_terracotta
+white_tulip
+white_wool
+wildflowers
+wildflowers_stem
+wither_rose
+yellow_candle
+yellow_candle_lit
+yellow_concrete
+yellow_concrete_powder
+yellow_glazed_terracotta
+yellow_shulker_box
+yellow_stained_glass
+yellow_stained_glass_pane_top
+yellow_stained_glass_seams
+yellow_terracotta
+yellow_wool
+
+Total block textures: 1245
+
+[ITEM TEXTURES]
+------------------------------------------------------------
+acacia_boat
+acacia_chest_boat
+acacia_door
+acacia_hanging_sign
+acacia_sign
+activator_rail
+amethyst_shard
+angler_pottery_sherd
+apple
+archer_pottery_sherd
+armadillo_scute
+armor_stand
+arms_up_pottery_sherd
+arrow
+arrow_e
+axolotl_bucket
+baked_potato
+bamboo
+bamboo_chest_raft
+bamboo_door
+bamboo_hanging_sign
+bamboo_raft
+bamboo_sign
+barrier
+beef
+beetroot
+beetroot_seeds
+beetroot_soup
+bell
+birch_boat
+birch_chest_boat
+birch_door
+birch_hanging_sign
+birch_sign
+black_bundle
+black_candle
+black_dye
+blade_pottery_sherd
+blaze_powder
+blaze_rod
+blue_bundle
+blue_candle
+blue_dye
+blue_egg
+bolt_armor_trim_smithing_template
+bone
+bone_meal
+book
+bordure_indented_banner_pattern
+bow
+bow_pulling_0
+bow_pulling_1
+bow_pulling_2
+bowl
+bread
+breeze_rod
+brewer_pottery_sherd
+brewing_stand
+brick
+broken_elytra
+brown_bundle
+brown_candle
+brown_dye
+brown_egg
+brush
+bucket
+bundle
+bundle_filled
+burn_pottery_sherd
+cake
+campfire
+candle
+carrot
+carrot_on_a_stick
+cauldron
+chain
+chainmail_boots
+chainmail_chestplate
+chainmail_helmet
+chainmail_leggings
+charcoal
+cherry_boat
+cherry_chest_boat
+cherry_door
+cherry_hanging_sign
+cherry_sign
+chest_minecart
+chicken
+chorus_fruit
+clay_ball
+clock_00
+clock_00_e
+clock_01
+clock_01_e
+clock_02
+clock_02_e
+clock_03
+clock_03_e
+clock_04
+clock_04_e
+clock_05
+clock_05_e
+clock_06
+clock_06_e
+clock_07
+clock_07_e
+clock_08
+clock_08_e
+clock_09
+clock_09_e
+clock_10
+clock_10_e
+clock_11
+clock_11_e
+clock_12
+clock_12_e
+clock_13
+clock_13_e
+clock_14
+clock_14_e
+clock_15
+clock_15_e
+clock_16
+clock_16_e
+clock_17
+clock_17_e
+clock_18
+clock_18_e
+clock_19
+clock_19_e
+clock_20
+clock_20_e
+clock_21
+clock_21_e
+clock_22
+clock_22_e
+clock_23
+clock_23_e
+clock_24
+clock_24_e
+clock_25
+clock_25_e
+clock_26
+clock_26_e
+clock_27
+clock_27_e
+clock_28
+clock_28_e
+clock_29
+clock_29_e
+clock_30
+clock_30_e
+clock_31
+clock_31_e
+clock_32
+clock_32_e
+clock_33
+clock_33_e
+clock_34
+clock_34_e
+clock_35
+clock_35_e
+clock_36
+clock_36_e
+clock_37
+clock_37_e
+clock_38
+clock_38_e
+clock_39
+clock_39_e
+clock_40
+clock_40_e
+clock_41
+clock_41_e
+clock_42
+clock_42_e
+clock_43
+clock_43_e
+clock_44
+clock_44_e
+clock_45
+clock_45_e
+clock_46
+clock_46_e
+clock_47
+clock_47_e
+clock_48
+clock_48_e
+clock_49
+clock_49_e
+clock_50
+clock_50_e
+clock_51
+clock_51_e
+clock_52
+clock_52_e
+clock_53
+clock_53_e
+clock_54
+clock_54_e
+clock_55
+clock_55_e
+clock_56
+clock_56_e
+clock_57
+clock_57_e
+clock_58
+clock_58_e
+clock_59
+clock_59_e
+clock_60
+clock_60_e
+clock_61
+clock_61_e
+clock_62
+clock_62_e
+clock_63
+clock_63_e
+clockoverlay
+coal
+coast_armor_trim_smithing_template
+cobweb
+cocoa_beans
+cod
+cod_bucket
+command_block_minecart
+compass_00
+compass_01
+compass_02
+compass_03
+compass_04
+compass_05
+compass_06
+compass_07
+compass_08
+compass_09
+compass_10
+compass_11
+compass_12
+compass_13
+compass_14
+compass_15
+compass_16
+compass_17
+compass_18
+compass_19
+compass_20
+compass_21
+compass_22
+compass_23
+compass_24
+compass_25
+compass_26
+compass_27
+compass_28
+compass_29
+compass_30
+compass_31
+cooked_beef
+cooked_chicken
+cooked_cod
+cooked_mutton
+cooked_porkchop
+cooked_rabbit
+cooked_salmon
+cookie
+copper_chain
+copper_door
+copper_ingot
+creeper_banner_pattern
+crimson_door
+crimson_hanging_sign
+crimson_sign
+crossbow_arrow
+crossbow_firework
+crossbow_pulling_0
+crossbow_pulling_1
+crossbow_pulling_2
+crossbow_standby
+cyan_bundle
+cyan_candle
+cyan_dye
+danger_pottery_sherd
+dark_oak_boat
+dark_oak_chest_boat
+dark_oak_door
+dark_oak_hanging_sign
+dark_oak_sign
+detector_rail
+diamond
+diamond_axe
+diamond_boots
+diamond_chestplate
+diamond_helmet
+diamond_hoe
+diamond_horse_armor
+diamond_leggings
+diamond_pickaxe
+diamond_shovel
+diamond_sword
+disc_fragment_5
+dragon_breath
+dried_kelp
+dune_armor_trim_smithing_template
+echo_shard
+egg
+egg_splash
+elytra
+emerald
+empty_armor_slot_boots
+empty_armor_slot_chestplate
+empty_armor_slot_helmet
+empty_armor_slot_leggings
+empty_armor_slot_shield
+empty_slot_amethyst_shard
+empty_slot_axe
+empty_slot_diamond
+empty_slot_emerald
+empty_slot_hoe
+empty_slot_ingot
+empty_slot_lapis_lazuli
+empty_slot_pickaxe
+empty_slot_quartz
+empty_slot_redstone_dust
+empty_slot_shovel
+empty_slot_smithing_template_armor_trim
+empty_slot_smithing_template_netherite_upgrade
+empty_slot_sword
+enchanted_book
+end_crystal
+ender_eye
+ender_pearl
+experience_bottle
+explorer_pottery_sherd
+exposed_copper_chain
+exposed_copper_door
+eye_armor_trim_smithing_template
+feather
+fermented_spider_eye
+field_masoned_banner_pattern
+filled_map
+fire_charge
+fire_charge_e
+firefly_bush
+firework_rocket
+firework_star
+firework_star_overlay
+fishing_rod
+fishing_rod_cast
+flint
+flint_and_steel
+flow_armor_trim_smithing_template
+flow_banner_pattern
+flow_pottery_sherd
+flower_banner_pattern
+flower_pot
+friend_pottery_sherd
+furnace_minecart
+ghast_tear
+glass_bottle
+glistering_melon_slice
+globe_banner_pattern
+glow_berries
+glow_ink_sac
+glow_ink_sac_e
+glow_item_frame
+glowstone_dust
+goat_horn
+gold_ingot
+gold_nugget
+golden_apple
+golden_axe
+golden_boots
+golden_carrot
+golden_chestplate
+golden_helmet
+golden_hoe
+golden_horse_armor
+golden_leggings
+golden_pickaxe
+golden_shovel
+golden_sword
+gray_bundle
+gray_candle
+gray_dye
+green_bundle
+green_candle
+green_dye
+gunpowder
+guster_banner_pattern
+guster_pottery_sherd
+heart_of_the_sea
+heart_pottery_sherd
+heartbreak_pottery_sherd
+honey_bottle
+honeycomb
+hopper_minecart
+host_armor_trim_smithing_template
+howl_pottery_sherd
+ink_sac
+iron_axe
+iron_boots
+iron_chain
+iron_chestplate
+iron_door
+iron_helmet
+iron_hoe
+iron_horse_armor
+iron_ingot
+iron_leggings
+iron_nugget
+iron_pickaxe
+iron_shovel
+iron_sword
+item_frame
+jungle_boat
+jungle_chest_boat
+jungle_door
+jungle_hanging_sign
+jungle_sign
+kelp
+knowledge_book
+lapis_lazuli
+lava_bucket
+lead
+leaf_litter
+leather
+leather_boots
+leather_boots_overlay
+leather_chestplate
+leather_chestplate_overlay
+leather_helmet
+leather_helmet_overlay
+leather_horse_armor
+leather_horse_armor_overlay
+leather_leggings
+leather_leggings_overlay
+light_00
+light_01
+light_02
+light_03
+light_04
+light_05
+light_06
+light_07
+light_08
+light_09
+light_10
+light_11
+light_12
+light_13
+light_14
+light_15
+light_blue_bundle
+light_blue_candle
+light_blue_dye
+light_gray_bundle
+light_gray_candle
+light_gray_dye
+lime_bundle
+lime_candle
+lime_dye
+lingering_potion
+mace
+magenta_bundle
+magenta_candle
+magenta_dye
+magma_cream
+magma_cream_e
+mangrove_boat
+mangrove_chest_boat
+mangrove_door
+mangrove_hanging_sign
+mangrove_propagule
+mangrove_sign
+map
+melon_seeds
+melon_slice
+milk_bucket
+minecart
+miner_pottery_sherd
+mojang_banner_pattern
+mourner_pottery_sherd
+mushroom_stew
+music_disc_11
+music_disc_13
+music_disc_5
+music_disc_blocks
+music_disc_cat
+music_disc_chirp
+music_disc_creator
+music_disc_creator_music_box
+music_disc_far
+music_disc_mall
+music_disc_mellohi
+music_disc_otherside
+music_disc_pigstep
+music_disc_precipice
+music_disc_relic
+music_disc_stal
+music_disc_strad
+music_disc_wait
+music_disc_ward
+mutton
+name_tag
+nautilus_shell
+nether_brick
+nether_sprouts
+nether_star
+nether_wart
+netherite_axe
+netherite_boots
+netherite_chestplate
+netherite_helmet
+netherite_hoe
+netherite_ingot
+netherite_leggings
+netherite_pickaxe
+netherite_scrap
+netherite_shovel
+netherite_sword
+netherite_upgrade_smithing_template
+oak_boat
+oak_chest_boat
+oak_door
+oak_hanging_sign
+oak_sign
+ominous_bottle
+ominous_trial_key
+orange_bundle
+orange_candle
+orange_dye
+oxidized_copper_chain
+oxidized_copper_door
+painting
+pale_oak_boat
+pale_oak_chest_boat
+pale_oak_door
+pale_oak_hanging_sign
+pale_oak_sign
+paper
+phantom_membrane
+piglin_banner_pattern
+pink_bundle
+pink_candle
+pink_dye
+pink_petals
+pitcher_plant
+pitcher_pod
+plenty_pottery_sherd
+pointed_dripstone
+poisonous_potato
+popped_chorus_fruit
+porkchop
+potato
+potion
+potion_overlay
+powder_snow_bucket
+powered_rail
+prismarine_crystals
+prismarine_shard
+prize_pottery_sherd
+pufferfish
+pufferfish_bucket
+pumpkin_pie
+pumpkin_seeds
+purple_bundle
+purple_candle
+purple_dye
+quartz
+rabbit
+rabbit_foot
+rabbit_hide
+rabbit_stew
+rail
+raiser_armor_trim_smithing_template
+raw_copper
+raw_gold
+raw_iron
+recovery_compass_00
+recovery_compass_01
+recovery_compass_02
+recovery_compass_03
+recovery_compass_04
+recovery_compass_05
+recovery_compass_06
+recovery_compass_07
+recovery_compass_08
+recovery_compass_09
+recovery_compass_10
+recovery_compass_11
+recovery_compass_12
+recovery_compass_13
+recovery_compass_14
+recovery_compass_15
+recovery_compass_16
+recovery_compass_17
+recovery_compass_18
+recovery_compass_19
+recovery_compass_20
+recovery_compass_21
+recovery_compass_22
+recovery_compass_23
+recovery_compass_24
+recovery_compass_25
+recovery_compass_26
+recovery_compass_27
+recovery_compass_28
+recovery_compass_29
+recovery_compass_30
+recovery_compass_31
+red_bundle
+red_candle
+red_dye
+redstone
+resin_brick
+resin_clump
+rib_armor_trim_smithing_template
+rotten_flesh
+saddle
+salmon
+salmon_bucket
+scrape_pottery_sherd
+scute
+sea_pickle
+seagrass
+sentry_armor_trim_smithing_template
+shaper_armor_trim_smithing_template
+sheaf_pottery_sherd
+shears
+shelter_pottery_sherd
+short_grass
+shulker_shell
+silence_armor_trim_smithing_template
+skull_banner_pattern
+skull_pottery_sherd
+slime_ball
+sniffer_egg
+snort_pottery_sherd
+snout_armor_trim_smithing_template
+snowball
+soul_campfire
+spawn_egg
+spawn_egg_overlay
+spectral_arrow
+spectral_arrow_e
+spider_eye
+spire_armor_trim_smithing_template
+splash_potion
+spruce_boat
+spruce_chest_boat
+spruce_door
+spruce_hanging_sign
+spruce_sign
+spyglass
+spyglass_model
+stick
+stone_axe
+stone_hoe
+stone_pickaxe
+stone_shovel
+stone_sword
+string
+structure_void
+sugar
+sugar_cane
+suspicious_stew
+sweet_berries
+tadpole_bucket
+tall_grass
+tide_armor_trim_smithing_template
+tipped_arrow_base
+tipped_arrow_base_e
+tipped_arrow_head
+tnt_minecart
+torchflower_seeds
+totem_of_undying
+trial_key
+trident
+trident_e
+tropical_fish
+tropical_fish_bucket
+turtle_egg
+turtle_helmet
+turtle_scute
+vex_armor_trim_smithing_template
+ward_armor_trim_smithing_template
+warped_door
+warped_fungus_on_a_stick
+warped_fungus_on_a_stick_e
+warped_hanging_sign
+warped_sign
+warped_sign_e
+water_bucket
+wayfinder_armor_trim_smithing_template
+weathered_copper_chain
+weathered_copper_door
+wheat
+wheat_seeds
+white_bundle
+white_candle
+white_dye
+wild_armor_trim_smithing_template
+wildflowers
+wooden_axe
+wooden_hoe
+wooden_pickaxe
+wooden_shovel
+wooden_sword
+writable_book
+written_book
+yellow_bundle
+yellow_candle
+yellow_dye
+
+Total item textures: 714
+
+[ENTITY TEXTURES]
+------------------------------------------------------------
+allay/allay
+armor/horse_armor_diamond
+armor/horse_armor_gold
+armor/horse_armor_iron
+armor/horse_armor_leather
+armorstand/wood
+axolotl/axolotl_blue
+axolotl/axolotl_cyan
+axolotl/axolotl_gold
+axolotl/axolotl_lucy
+axolotl/axolotl_wild
+banner/base
+banner/border
+banner/bricks
+banner/circle
+banner/creeper
+banner/cross
+banner/curly_border
+banner/diagonal_left
+banner/diagonal_right
+banner/diagonal_up_left
+banner/diagonal_up_right
+banner/flow
+banner/flower
+banner/globe
+banner/gradient
+banner/gradient_up
+banner/guster
+banner/half_horizontal
+banner/half_horizontal_bottom
+banner/half_vertical
+banner/half_vertical_right
+banner/mojang
+banner/piglin
+banner/rhombus
+banner/skull
+banner/small_stripes
+banner/square_bottom_left
+banner/square_bottom_right
+banner/square_top_left
+banner/square_top_right
+banner/straight_cross
+banner/stripe_bottom
+banner/stripe_center
+banner/stripe_downleft
+banner/stripe_downright
+banner/stripe_left
+banner/stripe_middle
+banner/stripe_right
+banner/stripe_top
+banner/triangle_bottom
+banner/triangle_top
+banner/triangles_bottom
+banner/triangles_top
+bear/polarbear
+bed/black
+bed/blue
+bed/brown
+bed/cyan
+bed/gray
+bed/green
+bed/light_blue
+bed/light_gray
+bed/lime
+bed/magenta
+bed/orange
+bed/pink
+bed/purple
+bed/red
+bed/white
+bed/yellow
+bee/bee
+bee/bee_angry
+bee/bee_angry_nectar
+bee/bee_nectar
+bee/bee_stinger
+bell/bell_body
+boat/acacia
+boat/bamboo
+boat/birch
+boat/cherry
+boat/dark_oak
+boat/jungle
+boat/mangrove
+boat/oak
+boat/pale_oak
+boat/spruce
+camel/camel
+camel_saddle/saddle
+cat/all_black
+cat/black
+cat/british_shorthair
+cat/calico
+cat/cat_collar
+cat/jellie
+cat/ocelot
+cat/persian
+cat/ragdoll
+cat/red
+cat/siamese
+cat/tabby
+cat/white
+chest/christmas
+chest/christmas_left
+chest/christmas_right
+chest/ender
+chest/normal
+chest/normal_left
+chest/normal_right
+chest/trapped
+chest/trapped_left
+chest/trapped_right
+chest_boat/acacia
+chest_boat/bamboo
+chest_boat/birch
+chest_boat/cherry
+chest_boat/dark_oak
+chest_boat/jungle
+chest_boat/mangrove
+chest_boat/oak
+chest_boat/pale_oak
+chest_boat/spruce
+chicken/cold_chicken
+chicken/warm_chicken
+conduit/base
+conduit/break_particle
+conduit/cage
+conduit/closed_eye
+conduit/open_eye
+conduit/wind
+conduit/wind_vertical
+cow/brown_mooshroom
+cow/brown_mushroom
+cow/cold_cow
+cow/cow
+cow/red_mooshroom
+cow/red_mushroom
+cow/warm_cow
+creaking/creaking
+creaking/creaking_eyes
+creeper/creeper
+creeper/creeper_armor
+decor/black
+decor/blue
+decor/brown
+decor/cyan
+decor/gray
+decor/green
+decor/light_blue
+decor/light_gray
+decor/lime
+decor/magenta
+decor/orange
+decor/pink
+decor/purple
+decor/red
+decor/trader_llama
+decor/white
+decor/yellow
+decorated_pot/angler_pottery_pattern
+decorated_pot/archer_pottery_pattern
+decorated_pot/arms_up_pottery_pattern
+decorated_pot/blade_pottery_pattern
+decorated_pot/brewer_pottery_pattern
+decorated_pot/burn_pottery_pattern
+decorated_pot/danger_pottery_pattern
+decorated_pot/decorated_pot_base
+decorated_pot/decorated_pot_side
+decorated_pot/explorer_pottery_pattern
+decorated_pot/flow_pottery_pattern
+decorated_pot/friend_pottery_pattern
+decorated_pot/guster_pottery_pattern
+decorated_pot/heart_pottery_pattern
+decorated_pot/heartbreak_pottery_pattern
+decorated_pot/howl_pottery_pattern
+decorated_pot/miner_pottery_pattern
+decorated_pot/mourner_pottery_pattern
+decorated_pot/plenty_pottery_pattern
+decorated_pot/prize_pottery_pattern
+decorated_pot/scrape_pottery_pattern
+decorated_pot/sheaf_pottery_pattern
+decorated_pot/shelter_pottery_pattern
+decorated_pot/skull_pottery_pattern
+decorated_pot/snort_pottery_pattern
+donkey_saddle/saddle
+end_crystal/end_crystal
+end_crystal/end_crystal_beam
+enderdragon/dragon
+enderdragon/dragon_exploding
+enderdragon/dragon_eyes
+enderdragon/dragon_fireball
+enderman/enderman
+enderman/enderman_eyes
+entity/armadillo
+entity/banner_base
+entity/bat
+entity/beacon_beam
+entity/blaze
+entity/chicken
+entity/dolphin
+entity/elytra
+entity/enchanting_table_book
+entity/end_gateway_beam
+entity/end_portal
+entity/endermite
+entity/experience_orb
+entity/fishing_hook
+entity/guardian
+entity/guardian_beam
+entity/guardian_elder
+entity/lead_knot
+entity/minecart
+entity/phantom
+entity/phantom_eyes
+entity/shield_base
+entity/shield_base_nopattern
+entity/silverfish
+entity/snow_golem
+entity/spider_eyes
+entity/steve
+entity/trident
+entity/trident_riptide
+entity/wandering_trader
+entity/witch
+fish/cod
+fish/pufferfish
+fish/salmon
+fish/tropical_a
+fish/tropical_a_pattern_1
+fish/tropical_a_pattern_2
+fish/tropical_a_pattern_3
+fish/tropical_a_pattern_4
+fish/tropical_a_pattern_5
+fish/tropical_a_pattern_6
+fish/tropical_b
+fish/tropical_b_pattern_1
+fish/tropical_b_pattern_2
+fish/tropical_b_pattern_3
+fish/tropical_b_pattern_4
+fish/tropical_b_pattern_5
+fish/tropical_b_pattern_6
+fox/fox
+fox/fox_sleep
+fox/snow_fox
+fox/snow_fox_sleep
+frog/cold_frog
+frog/temperate_frog
+frog/warm_frog
+ghast/ghast
+ghast/ghast_shooting
+goat/goat
+hanging/acacia
+hanging/bamboo
+hanging/birch
+hanging/cherry
+hanging/crimson
+hanging/dark_oak
+hanging/jungle
+hanging/mangrove
+hanging/oak
+hanging/pale_oak
+hanging/spruce
+hanging/warped
+hoglin/hoglin
+hoglin/zoglin
+horse/donkey
+horse/horse_black
+horse/horse_brown
+horse/horse_chestnut
+horse/horse_creamy
+horse/horse_darkbrown
+horse/horse_gray
+horse/horse_markings_blackdots
+horse/horse_markings_white
+horse/horse_markings_whitedots
+horse/horse_markings_whitefield
+horse/horse_skeleton
+horse/horse_white
+horse/horse_zombie
+horse/mule
+horse_body/diamond
+horse_body/gold
+horse_body/iron
+horse_body/leather
+horse_body/leather_overlay
+horse_saddle/saddle
+humanoid/chainmail
+humanoid/diamond
+humanoid/gold
+humanoid/iron
+humanoid/leather
+humanoid/leather_overlay
+humanoid/netherite
+humanoid/turtle_scute
+humanoid_leggings/chainmail
+humanoid_leggings/diamond
+humanoid_leggings/gold
+humanoid_leggings/iron
+humanoid_leggings/leather
+humanoid_leggings/leather_overlay
+humanoid_leggings/netherite
+illager/evoker
+illager/evoker_fangs
+illager/pillager
+illager/ravager
+illager/vex
+illager/vex_charging
+illager/vindicator
+iron_golem/iron_golem
+iron_golem/iron_golem_crackiness_high
+iron_golem/iron_golem_crackiness_low
+iron_golem/iron_golem_crackiness_medium
+llama/brown
+llama/creamy
+llama/gray
+llama/spit
+llama/white
+llama_body/black
+llama_body/blue
+llama_body/brown
+llama_body/cyan
+llama_body/gray
+llama_body/green
+llama_body/light_blue
+llama_body/light_gray
+llama_body/lime
+llama_body/magenta
+llama_body/orange
+llama_body/pink
+llama_body/purple
+llama_body/red
+llama_body/trader_llama
+llama_body/white
+llama_body/yellow
+mule_saddle/saddle
+panda/aggressive_panda
+panda/brown_panda
+panda/lazy_panda
+panda/panda
+panda/playful_panda
+panda/weak_panda
+panda/worried_panda
+parrot/parrot_blue
+parrot/parrot_green
+parrot/parrot_grey
+parrot/parrot_red_blue
+parrot/parrot_yellow_blue
+pig/cold_pig
+pig/pig
+pig/pig_saddle
+pig/temperate_pig
+pig/warm_pig
+pig_saddle/saddle
+piglin/piglin
+piglin/piglin_brute
+piglin/zombified_piglin
+profession/armorer
+profession/butcher
+profession/cartographer
+profession/cleric
+profession/farmer
+profession/fisherman
+profession/fletcher
+profession/leatherworker
+profession/librarian
+profession/mason
+profession/nitwit
+profession/shepherd
+profession/toolsmith
+profession/weaponsmith
+profession_level/diamond
+profession_level/emerald
+profession_level/gold
+profession_level/iron
+profession_level/stone
+projectiles/arrow
+projectiles/spectral_arrow
+projectiles/tipped_arrow
+rabbit/black
+rabbit/brown
+rabbit/caerbannog
+rabbit/gold
+rabbit/salt
+rabbit/toast
+rabbit/white
+rabbit/white_splotched
+sheep/sheep
+sheep/sheep_fur
+shield/base
+shield/border
+shield/bricks
+shield/circle
+shield/creeper
+shield/cross
+shield/curly_border
+shield/diagonal_left
+shield/diagonal_right
+shield/diagonal_up_left
+shield/diagonal_up_right
+shield/flow
+shield/flower
+shield/globe
+shield/gradient
+shield/gradient_up
+shield/guster
+shield/half_horizontal
+shield/half_horizontal_bottom
+shield/half_vertical
+shield/half_vertical_right
+shield/mojang
+shield/piglin
+shield/rhombus
+shield/skull
+shield/small_stripes
+shield/square_bottom_left
+shield/square_bottom_right
+shield/square_top_left
+shield/square_top_right
+shield/straight_cross
+shield/stripe_bottom
+shield/stripe_center
+shield/stripe_downleft
+shield/stripe_downright
+shield/stripe_left
+shield/stripe_middle
+shield/stripe_right
+shield/stripe_top
+shield/triangle_bottom
+shield/triangle_top
+shield/triangles_bottom
+shield/triangles_top
+shulker/shulker
+shulker/shulker_black
+shulker/shulker_blue
+shulker/shulker_brown
+shulker/shulker_cyan
+shulker/shulker_gray
+shulker/shulker_green
+shulker/shulker_light_blue
+shulker/shulker_light_gray
+shulker/shulker_lime
+shulker/shulker_magenta
+shulker/shulker_orange
+shulker/shulker_pink
+shulker/shulker_purple
+shulker/shulker_red
+shulker/shulker_white
+shulker/shulker_yellow
+shulker/spark
+signs/acacia
+signs/bamboo
+signs/birch
+signs/cherry
+signs/crimson
+signs/dark_oak
+signs/jungle
+signs/mangrove
+signs/oak
+signs/pale_oak
+signs/spruce
+signs/warped
+skeleton/bogged
+skeleton/bogged_overlay
+skeleton/skeleton
+skeleton/stray
+skeleton/stray_overlay
+skeleton/wither_skeleton
+skeleton_horse_saddle/saddle
+slime/magmacube
+slime/slime
+sniffer/sniffer
+spider/cave_spider
+spider/spider
+squid/glow_squid
+squid/squid
+strider/strider
+strider/strider_cold
+strider/strider_saddle
+tadpole/tadpole
+turtle/big_sea_turtle
+type/desert
+type/jungle
+type/plains
+type/savanna
+type/snow
+type/swamp
+type/taiga
+villager/villager
+warden/warden
+wings/elytra
+wither/wither
+wither/wither_armor
+wither/wither_invulnerable
+wolf/wolf
+wolf/wolf_angry
+wolf/wolf_ashen
+wolf/wolf_ashen_angry
+wolf/wolf_ashen_tame
+wolf/wolf_black
+wolf/wolf_black_angry
+wolf/wolf_black_tame
+wolf/wolf_chestnut
+wolf/wolf_chestnut_angry
+wolf/wolf_chestnut_tame
+wolf/wolf_collar
+wolf/wolf_rusty
+wolf/wolf_rusty_angry
+wolf/wolf_rusty_tame
+wolf/wolf_snowy
+wolf/wolf_snowy_angry
+wolf/wolf_snowy_tame
+wolf/wolf_spotted
+wolf/wolf_spotted_angry
+wolf/wolf_spotted_tame
+wolf/wolf_striped
+wolf/wolf_striped_angry
+wolf/wolf_striped_tame
+wolf/wolf_tame
+wolf/wolf_woods
+wolf/wolf_woods_angry
+wolf/wolf_woods_tame
+zombie/drowned
+zombie/drowned_outer_layer
+zombie/husk
+zombie/zombie
+zombie_horse_saddle/saddle
+zombie_villager/zombie_villager
+
+Total entity textures: 527
+
+============================================================
+SUGGESTED GF BLOCK IDs (tên riêng, không dính MC)
+Format: GF_ID | texture_name | suggested_gf_name
+============================================================
+
+GF_200 | acacia_door_bottom | gf_acacia_door_bottom
+GF_201 | acacia_door_top | gf_acacia_door_top
+GF_202 | acacia_leaves | gf_acacia_leaves
+GF_203 | acacia_log | gf_acacia_log
+GF_204 | acacia_log_top | gf_acacia_log_top
+GF_205 | acacia_planks | gf_acacia_planks
+GF_206 | acacia_sapling | gf_acacia_sapling
+GF_207 | acacia_trapdoor | gf_acacia_trapdoor
+GF_208 | activator_rail | gf_activator_rail
+GF_209 | activator_rail_on | gf_activator_rail_on
+GF_210 | allium | gf_allium
+GF_211 | amethyst_block | gf_amethyst_cube
+GF_212 | amethyst_cluster | gf_amethyst_cluster
+GF_213 | an | gf_an
+GF_214 | ancient_debris_side | gf_ancient_debris_side
+GF_215 | ancient_debris_top | gf_ancient_debris_top
+GF_216 | andesite | gf_andesite
+GF_217 | anvil | gf_anvil
+GF_218 | anvil_bottom | gf_anvil_bottom
+GF_219 | anvil_top | gf_anvil_top
+GF_220 | as | gf_as
+GF_221 | attached_melon_stem | gf_attached_melon_stem
+GF_222 | attached_pumpkin_stem | gf_attached_pumpkin_stem
+GF_223 | azalea_leaves | gf_azalea_leaves
+GF_224 | azalea_leaves2 | gf_azalea_leaves2
+GF_225 | azalea_plant | gf_azalea_plant
+GF_226 | azalea_side | gf_azalea_side
+GF_227 | azalea_top | gf_azalea_top
+GF_228 | azure_bluet | gf_azure_bluet
+GF_229 | bamboo_block | gf_bamboo_cube
+GF_230 | bamboo_block_top | gf_bamboo_block_top
+GF_231 | bamboo_button | gf_bamboo_button
+GF_232 | bamboo_door_bottom | gf_bamboo_door_bottom
+GF_233 | bamboo_door_top | gf_bamboo_door_top
+GF_234 | bamboo_large_leaves | gf_bamboo_large_leaves
+GF_235 | bamboo_mosaic | gf_bamboo_mosaic
+GF_236 | bamboo_planks | gf_bamboo_planks
+GF_237 | bamboo_singleleaf | gf_bamboo_singleleaf
+GF_238 | bamboo_small_leaves | gf_bamboo_small_leaves
+GF_239 | bamboo_stage0 | gf_bamboo_stage0
+GF_240 | bamboo_stalk | gf_bamboo_stalk
+GF_241 | bamboo_trapdoor | gf_bamboo_trapdoor
+GF_242 | barrel_bottom | gf_barrel_bottom
+GF_243 | barrel_side | gf_barrel_side
+GF_244 | barrel_top | gf_barrel_top
+GF_245 | barrel_top_open | gf_barrel_top_open
+GF_246 | basalt_side | gf_basalt_side
+GF_247 | basalt_top | gf_basalt_top
+GF_248 | beacon | gf_beacon
+GF_249 | bedrock | gf_bedrock
+GF_250 | bee_nest_bottom | gf_bee_nest_bottom
+GF_251 | bee_nest_front | gf_bee_nest_front
+GF_252 | bee_nest_front_honey | gf_bee_nest_front_honey
+GF_253 | bee_nest_side | gf_bee_nest_side
+GF_254 | bee_nest_top | gf_bee_nest_top
+GF_255 | beehive_end | gf_beehive_end
+GF_256 | beehive_front | gf_beehive_front
+GF_257 | beehive_front_honey | gf_beehive_front_honey
+GF_258 | beehive_side | gf_beehive_side
+GF_259 | beetroots_stage0 | gf_beetroots_stage0
+GF_260 | beetroots_stage1 | gf_beetroots_stage1
+GF_261 | beetroots_stage2 | gf_beetroots_stage2
+GF_262 | beetroots_stage3 | gf_beetroots_stage3
+GF_263 | bell_bottom | gf_bell_bottom
+GF_264 | big_dripleaf_side | gf_big_dripleaf_side
+GF_265 | big_dripleaf_stem | gf_big_dripleaf_stem
+GF_266 | big_dripleaf_tip | gf_big_dripleaf_tip
+GF_267 | big_dripleaf_top | gf_big_dripleaf_top
+GF_268 | birch_door_bottom | gf_birch_door_bottom
+GF_269 | birch_door_top | gf_birch_door_top
+GF_270 | birch_leaves | gf_birch_leaves
+GF_271 | birch_log | gf_birch_log
+GF_272 | birch_log_top | gf_birch_log_top
+GF_273 | birch_planks | gf_birch_planks
+GF_274 | birch_sapling | gf_birch_sapling
+GF_275 | birch_trapdoor | gf_birch_trapdoor
+GF_276 | black_candle | gf_black_candle
+GF_277 | black_candle_lit | gf_black_candle_lit
+GF_278 | black_concrete | gf_black_concrete
+GF_279 | black_concrete_powder | gf_black_concrete_powder
+GF_280 | black_glazed_terracotta | gf_black_glazed_terracotta
+GF_281 | black_shulker_box | gf_black_shulker_box
+GF_282 | black_stained_glass | gf_black_stained_glass
+GF_283 | black_stained_glass_pane_top | gf_black_stained_glass_pane_top
+GF_284 | black_stained_glass_seams | gf_black_stained_glass_seams
+GF_285 | black_terracotta | gf_black_terracotta
+GF_286 | black_wool | gf_black_wool
+GF_287 | blackstone | gf_blackstone
+GF_288 | blackstone_top | gf_blackstone_top
+GF_289 | blast_furnace_front | gf_blast_furnace_front
+GF_290 | blast_furnace_front_on | gf_blast_furnace_front_on
+GF_291 | blast_furnace_front2 | gf_blast_furnace_front2
+GF_292 | blast_furnace_side | gf_blast_furnace_side
+GF_293 | blast_furnace_top | gf_blast_furnace_top
+GF_294 | blinky | gf_blinky
+GF_295 | blinky2 | gf_blinky2
+GF_296 | blue_candle | gf_blue_candle
+GF_297 | blue_candle_lit | gf_blue_candle_lit
+GF_298 | blue_concrete | gf_blue_concrete
+GF_299 | blue_concrete_powder | gf_blue_concrete_powder
+GF_300 | blue_glazed_terracotta | gf_blue_glazed_terracotta
+GF_301 | blue_ice | gf_blue_ice
+GF_302 | blue_orchid | gf_blue_orchid
+GF_303 | blue_shulker_box | gf_blue_shulker_box
+GF_304 | blue_stained_glass | gf_blue_stained_glass
+GF_305 | blue_stained_glass_pane_top | gf_blue_stained_glass_pane_top
+GF_306 | blue_stained_glass_seams | gf_blue_stained_glass_seams
+GF_307 | blue_terracotta | gf_blue_terracotta
+GF_308 | blue_wool | gf_blue_wool
+GF_309 | bn | gf_bn
+GF_310 | bone_block_side | gf_bone_block_side
+GF_311 | bone_block_top | gf_bone_block_top
+GF_312 | bookshelf | gf_bookshelf
+GF_313 | brain_coral | gf_brain_coral
+GF_314 | brain_coral_block | gf_brain_coral_cube
+GF_315 | brain_coral_fan | gf_brain_coral_fan
+GF_316 | branches | gf_branches
+GF_317 | brewing_stand | gf_brewing_stand
+GF_318 | brewing_stand_base | gf_brewing_stand_base
+GF_319 | bricks | gf_bricks
+GF_320 | brown_candle | gf_brown_candle
+GF_321 | brown_candle_lit | gf_brown_candle_lit
+GF_322 | brown_concrete | gf_brown_concrete
+GF_323 | brown_concrete_powder | gf_brown_concrete_powder
+GF_324 | brown_glazed_terracotta | gf_brown_glazed_terracotta
+GF_325 | brown_mushroom | gf_brown_mushroom
+GF_326 | brown_mushroom_block | gf_brown_mushroom_cube
+GF_327 | brown_shulker_box | gf_brown_shulker_box
+GF_328 | brown_stained_glass | gf_brown_stained_glass
+GF_329 | brown_stained_glass_pane_top | gf_brown_stained_glass_pane_top
+GF_330 | brown_stained_glass_seams | gf_brown_stained_glass_seams
+GF_331 | brown_terracotta | gf_brown_terracotta
+GF_332 | brown_wool | gf_brown_wool
+GF_333 | bubble_coral | gf_bubble_coral
+GF_334 | bubble_coral_block | gf_bubble_coral_cube
+GF_335 | bubble_coral_fan | gf_bubble_coral_fan
+GF_336 | budding_amethyst | gf_budding_amethyst
+GF_337 | bush | gf_bush
+GF_338 | cactus_bottom | gf_cactus_bottom
+GF_339 | cactus_flower | gf_cactus_flower
+GF_340 | cactus_side | gf_cactus_side
+GF_341 | cactus_top | gf_cactus_top
+GF_342 | cake_bottom | gf_cake_bottom
+GF_343 | cake_inner | gf_cake_inner
+GF_344 | cake_side | gf_cake_side
+GF_345 | cake_top | gf_cake_top
+GF_346 | calcite | gf_calcite
+GF_347 | campfire_fire | gf_campfire_fire
+GF_348 | campfire_log | gf_campfire_log
+GF_349 | campfire_log_lit | gf_campfire_log_lit
+GF_350 | campfire_log_unlit | gf_campfire_log_unlit
+GF_351 | candle | gf_candle
+GF_352 | candle_lit | gf_candle_lit
+GF_353 | candleflame | gf_candleflame
+GF_354 | carrots_stage0 | gf_carrots_stage0
+GF_355 | carrots_stage1 | gf_carrots_stage1
+GF_356 | carrots_stage2 | gf_carrots_stage2
+GF_357 | carrots_stage3 | gf_carrots_stage3
+GF_358 | cartography_table_side1 | gf_cartography_table_side1
+GF_359 | cartography_table_side2 | gf_cartography_table_side2
+GF_360 | cartography_table_side3 | gf_cartography_table_side3
+GF_361 | cartography_table_side4 | gf_cartography_table_side4
+GF_362 | cartography_table_top | gf_cartography_table_top
+GF_363 | carved_pumpkin | gf_carved_pumpkin
+GF_364 | carved_pumpkin_top | gf_carved_pumpkin_top
+GF_365 | catalyst_sides | gf_catalyst_sides
+GF_366 | cauldron_bottom | gf_cauldron_bottom
+GF_367 | cauldron_bottom_hot | gf_cauldron_bottom_hot
+GF_368 | cauldron_inner | gf_cauldron_inner
+GF_369 | cauldron_side | gf_cauldron_side
+GF_370 | cauldron_side_hot | gf_cauldron_side_hot
+GF_371 | cauldron_top | gf_cauldron_top
+GF_372 | cauldron_water | gf_cauldron_water
+GF_373 | cave_vines | gf_cave_vines
+GF_374 | cave_vines_lit | gf_cave_vines_lit
+GF_375 | cave_vines_plant | gf_cave_vines_plant
+GF_376 | cave_vines_plant_lit | gf_cave_vines_plant_lit
+GF_377 | chain | gf_chain
+GF_378 | chain_command_block_back | gf_chain_command_block_back
+GF_379 | chain_command_block_conditional | gf_chain_command_block_conditional
+GF_380 | chain_command_block_front | gf_chain_command_block_front
+GF_381 | chain_command_block_side | gf_chain_command_block_side
+GF_382 | cherry_door_bottom | gf_cherry_door_bottom
+GF_383 | cherry_door_top | gf_cherry_door_top
+GF_384 | cherry_leaves | gf_cherry_leaves
+GF_385 | cherry_log | gf_cherry_log
+GF_386 | cherry_log_top | gf_cherry_log_top
+GF_387 | cherry_planks | gf_cherry_planks
+GF_388 | cherry_sapling | gf_cherry_sapling
+GF_389 | cherry_trapdoor | gf_cherry_trapdoor
+GF_390 | chipped_anvil_top | gf_chipped_anvil_top
+GF_391 | chiseled_bookshelf_empty | gf_chiseled_bookshelf_empty
+GF_392 | chiseled_bookshelf_occupied | gf_chiseled_bookshelf_occupied
+GF_393 | chiseled_bookshelf_occupied2 | gf_chiseled_bookshelf_occupied2
+GF_394 | chiseled_bookshelf_side | gf_chiseled_bookshelf_side
+GF_395 | chiseled_bookshelf_top | gf_chiseled_bookshelf_top
+GF_396 | chiseled_copper | gf_chiseled_copper
+GF_397 | chiseled_deepslate | gf_chiseled_deepslate
+GF_398 | chiseled_nether_bricks | gf_chiseled_nether_bricks
+GF_399 | chiseled_polished_blackstone | gf_chiseled_polished_blackstone
+GF_400 | chiseled_quartz_block | gf_chiseled_quartz_cube
+GF_401 | chiseled_quartz_block_top | gf_chiseled_quartz_block_top
+GF_402 | chiseled_red_sandstone | gf_chiseled_red_sandstone
+GF_403 | chiseled_resin_bricks | gf_chiseled_resin_bricks
+GF_404 | chiseled_sandstone | gf_chiseled_sandstone
+GF_405 | chiseled_stone_bricks | gf_chiseled_stone_bricks
+GF_406 | chiseled_tuff | gf_chiseled_tuff
+GF_407 | chiseled_tuff_bricks | gf_chiseled_tuff_bricks
+GF_408 | chiseled_tuff_bricks_top | gf_chiseled_tuff_bricks_top
+GF_409 | chiseled_tuff_top | gf_chiseled_tuff_top
+GF_410 | chorus_flower | gf_chorus_flower
+GF_411 | chorus_flower_dead | gf_chorus_flower_dead
+GF_412 | chorus_plant | gf_chorus_plant
+GF_413 | clay | gf_clay
+GF_414 | closed_eyeblossom | gf_closed_eyeblossom
+GF_415 | cn | gf_cn
+GF_416 | coal_block | gf_coal_cube
+GF_417 | coal_ore | gf_coal_vein
+GF_418 | coarse_dirt | gf_coarse_dirt
+GF_419 | cobbled_deepslate | gf_cobbled_deepslate
+GF_420 | cobblestone | gf_cobblestone
+GF_421 | cobweb | gf_cobweb
+GF_422 | cocoa_stage0 | gf_cocoa_stage0
+GF_423 | cocoa_stage1 | gf_cocoa_stage1
+GF_424 | cocoa_stage2 | gf_cocoa_stage2
+GF_425 | command_block_back | gf_command_block_back
+GF_426 | command_block_conditional | gf_command_block_conditional
+GF_427 | command_block_front | gf_command_block_front
+GF_428 | command_block_side | gf_command_block_side
+GF_429 | comparator | gf_comparator
+GF_430 | comparator_glow | gf_comparator_glow
+GF_431 | comparator_on | gf_comparator_on
+GF_432 | comparator_on_glow | gf_comparator_on_glow
+GF_433 | composter_bottom | gf_composter_bottom
+GF_434 | composter_compost | gf_composter_compost
+GF_435 | composter_ready | gf_composter_ready
+GF_436 | composter_side | gf_composter_side
+GF_437 | composter_top | gf_composter_top
+GF_438 | conduit | gf_conduit
+GF_439 | copper_bars | gf_copper_bars
+GF_440 | copper_bars_top | gf_copper_bars_top
+GF_441 | copper_block | gf_copper_cube
+GF_442 | copper_bulb | gf_copper_bulb
+GF_443 | copper_bulb_lit | gf_copper_bulb_lit
+GF_444 | copper_bulb_lit_powered | gf_copper_bulb_lit_powered
+GF_445 | copper_bulb_lit_powered2 | gf_copper_bulb_lit_powered2
+GF_446 | copper_bulb_lit2 | gf_copper_bulb_lit2
+GF_447 | copper_bulb_powered | gf_copper_bulb_powered
+GF_448 | copper_bulb_powered2 | gf_copper_bulb_powered2
+GF_449 | copper_bulb2 | gf_copper_bulb2
+GF_450 | copper_chain | gf_copper_chain
+GF_451 | copper_door_bottom | gf_copper_door_bottom
+GF_452 | copper_door_top | gf_copper_door_top
+GF_453 | copper_fire_flame | gf_copper_fire_flame
+GF_454 | copper_grate | gf_copper_grate
+GF_455 | copper_grate2 | gf_copper_grate2
+GF_456 | copper_lantern | gf_copper_lantern
+GF_457 | copper_ore | gf_copper_vein
+GF_458 | copper_torch | gf_copper_torch
+GF_459 | copper_trapdoor | gf_copper_trapdoor
+GF_460 | cornflower | gf_cornflower
+GF_461 | cracked_deepslate_bricks | gf_cracked_deepslate_bricks
+GF_462 | cracked_deepslate_tiles | gf_cracked_deepslate_tiles
+GF_463 | cracked_nether_bricks | gf_cracked_nether_bricks
+GF_464 | cracked_polished_blackstone_bricks | gf_cracked_polished_blackstone_bricks
+GF_465 | cracked_stone_bricks | gf_cracked_stone_bricks
+GF_466 | crafter_bottom | gf_crafter_bottom
+GF_467 | crafter_door | gf_crafter_door
+GF_468 | crafter_east | gf_crafter_east
+GF_469 | crafter_east_triggered | gf_crafter_east_triggered
+GF_470 | crafter_north | gf_crafter_north
+GF_471 | crafter_south | gf_crafter_south
+GF_472 | crafter_south_triggered | gf_crafter_south_triggered
+GF_473 | crafter_top | gf_crafter_top
+GF_474 | crafter_top_crafting | gf_crafter_top_crafting
+GF_475 | crafter_top_triggered | gf_crafter_top_triggered
+GF_476 | crafter_west | gf_crafter_west
+GF_477 | crafter_west_triggered | gf_crafter_west_triggered
+GF_478 | crafting_table_front | gf_crafting_table_front
+GF_479 | crafting_table_side | gf_crafting_table_side
+GF_480 | crafting_table_top | gf_crafting_table_top
+GF_481 | creaking_heart | gf_creaking_heart
+GF_482 | creaking_heart_active | gf_creaking_heart_active
+GF_483 | creaking_heart_top | gf_creaking_heart_top
+GF_484 | creaking_heart_top_active | gf_creaking_heart_top_active
+GF_485 | crimson_door_bottom | gf_crimson_door_bottom
+GF_486 | crimson_door_top | gf_crimson_door_top
+GF_487 | crimson_fungus | gf_crimson_fungus
+GF_488 | crimson_nylium | gf_crimson_nylium
+GF_489 | crimson_nylium_side | gf_crimson_nylium_side
+GF_490 | crimson_planks | gf_crimson_planks
+GF_491 | crimson_roots | gf_crimson_roots
+GF_492 | crimson_roots_pot | gf_crimson_roots_pot
+GF_493 | crimson_stem | gf_crimson_stem
+GF_494 | crimson_stem_top | gf_crimson_stem_top
+GF_495 | crimson_trapdoor | gf_crimson_trapdoor
+GF_496 | crying_obsidian | gf_crying_obsidian
+GF_497 | crying_obsidian_top | gf_crying_obsidian_top
+GF_498 | cs | gf_cs
+GF_499 | cut_copper | gf_cut_copper
+GF_500 | cut_red_sandstone | gf_cut_red_sandstone
+GF_501 | cut_sandstone | gf_cut_sandstone
+GF_502 | cyan_candle | gf_cyan_candle
+GF_503 | cyan_candle_lit | gf_cyan_candle_lit
+GF_504 | cyan_concrete | gf_cyan_concrete
+GF_505 | cyan_concrete_powder | gf_cyan_concrete_powder
+GF_506 | cyan_glazed_terracotta | gf_cyan_glazed_terracotta
+GF_507 | cyan_shulker_box | gf_cyan_shulker_box
+GF_508 | cyan_stained_glass | gf_cyan_stained_glass
+GF_509 | cyan_stained_glass_pane_top | gf_cyan_stained_glass_pane_top
+GF_510 | cyan_stained_glass_seams | gf_cyan_stained_glass_seams
+GF_511 | cyan_terracotta | gf_cyan_terracotta
+GF_512 | cyan_wool | gf_cyan_wool
+GF_513 | damaged_anvil_top | gf_damaged_anvil_top
+GF_514 | dandelion | gf_dandelion
+GF_515 | dark_oak_door_bottom | gf_dark_oak_door_bottom
+GF_516 | dark_oak_door_top | gf_dark_oak_door_top
+GF_517 | dark_oak_leaves | gf_dark_oak_leaves
+GF_518 | dark_oak_log | gf_dark_oak_log
+GF_519 | dark_oak_log_top | gf_dark_oak_log_top
+GF_520 | dark_oak_planks | gf_dark_oak_planks
+GF_521 | dark_oak_sapling | gf_dark_oak_sapling
+GF_522 | dark_oak_trapdoor | gf_dark_oak_trapdoor
+GF_523 | dark_prismarine | gf_dark_prismarine
+GF_524 | daylight_detector_inverted_top | gf_daylight_detector_inverted_top
+GF_525 | daylight_detector_side | gf_daylight_detector_side
+GF_526 | daylight_detector_top | gf_daylight_detector_top
+GF_527 | dead_brain_coral | gf_dead_brain_coral
+GF_528 | dead_brain_coral_block | gf_dead_brain_coral_cube
+GF_529 | dead_brain_coral_fan | gf_dead_brain_coral_fan
+GF_530 | dead_bubble_coral | gf_dead_bubble_coral
+GF_531 | dead_bubble_coral_block | gf_dead_bubble_coral_cube
+GF_532 | dead_bubble_coral_fan | gf_dead_bubble_coral_fan
+GF_533 | dead_bush | gf_dead_bush
+GF_534 | dead_fire_coral | gf_dead_fire_coral
+GF_535 | dead_fire_coral_block | gf_dead_fire_coral_cube
+GF_536 | dead_fire_coral_fan | gf_dead_fire_coral_fan
+GF_537 | dead_horn_coral | gf_dead_horn_coral
+GF_538 | dead_horn_coral_block | gf_dead_horn_coral_cube
+GF_539 | dead_horn_coral_fan | gf_dead_horn_coral_fan
+GF_540 | dead_pickle | gf_dead_pickle
+GF_541 | dead_tube_coral | gf_dead_tube_coral
+GF_542 | dead_tube_coral_block | gf_dead_tube_coral_cube
+GF_543 | dead_tube_coral_fan | gf_dead_tube_coral_fan
+GF_544 | debug | gf_debug
+GF_545 | debug2 | gf_debug2
+GF_546 | deepslate | gf_deepslate
+GF_547 | deepslate_bricks | gf_deepslate_bricks
+GF_548 | deepslate_coal_ore | gf_deepslate_coal_vein
+GF_549 | deepslate_coal_ore_top | gf_deepslate_coal_ore_top
+GF_550 | deepslate_copper_ore | gf_deepslate_copper_vein
+GF_551 | deepslate_copper_ore_top | gf_deepslate_copper_ore_top
+GF_552 | deepslate_diamond_ore | gf_deepslate_diamond_vein
+GF_553 | deepslate_diamond_ore_top | gf_deepslate_diamond_ore_top
+GF_554 | deepslate_emerald_ore | gf_deepslate_emerald_vein
+GF_555 | deepslate_emerald_ore_top | gf_deepslate_emerald_ore_top
+GF_556 | deepslate_gold_ore | gf_deepslate_gold_vein
+GF_557 | deepslate_gold_ore_top | gf_deepslate_gold_ore_top
+GF_558 | deepslate_iron_ore | gf_deepslate_iron_vein
+GF_559 | deepslate_iron_ore_top | gf_deepslate_iron_ore_top
+GF_560 | deepslate_lapis_ore | gf_deepslate_lapis_vein
+GF_561 | deepslate_lapis_ore_top | gf_deepslate_lapis_ore_top
+GF_562 | deepslate_redstone_ore | gf_deepslate_redstone_vein
+GF_563 | deepslate_redstone_ore_top | gf_deepslate_redstone_ore_top
+GF_564 | deepslate_tiles | gf_deepslate_tiles
+GF_565 | deepslate_top | gf_deepslate_top
+GF_566 | destroy_stage_0 | gf_destroy_stage_0
+GF_567 | destroy_stage_1 | gf_destroy_stage_1
+GF_568 | destroy_stage_2 | gf_destroy_stage_2
+GF_569 | destroy_stage_3 | gf_destroy_stage_3
+GF_570 | destroy_stage_4 | gf_destroy_stage_4
+GF_571 | destroy_stage_5 | gf_destroy_stage_5
+GF_572 | destroy_stage_6 | gf_destroy_stage_6
+GF_573 | destroy_stage_7 | gf_destroy_stage_7
+GF_574 | destroy_stage_8 | gf_destroy_stage_8
+GF_575 | destroy_stage_9 | gf_destroy_stage_9
+GF_576 | detector_rail | gf_detector_rail
+GF_577 | detector_rail_on | gf_detector_rail_on
+GF_578 | diamond_block | gf_diamond_cube
+GF_579 | diamond_ore | gf_diamond_vein
+GF_580 | dim_fire_0 | gf_dim_fire_0
+GF_581 | diorite | gf_diorite
+GF_582 | dirt | gf_dirt
+GF_583 | dirt_path_side | gf_dirt_path_side
+GF_584 | dirt_path_top | gf_dirt_path_top
+GF_585 | dispenser_front | gf_dispenser_front
+GF_586 | dispenser_front_vertical | gf_dispenser_front_vertical
+GF_587 | dn | gf_dn
+GF_588 | dragon_egg | gf_dragon_egg
+GF_589 | dried_kelp_bottom | gf_dried_kelp_bottom
+GF_590 | dried_kelp_side | gf_dried_kelp_side
+GF_591 | dried_kelp_top | gf_dried_kelp_top
+GF_592 | dripstone_block | gf_dripstone_cube
+GF_593 | dropper_front | gf_dropper_front
+GF_594 | dropper_front_vertical | gf_dropper_front_vertical
+GF_595 | ds | gf_ds
+GF_596 | emerald_block | gf_emerald_cube
+GF_597 | emerald_ore | gf_emerald_vein
+GF_598 | en | gf_en
+GF_599 | enchanting_table_side | gf_enchanting_table_side
+GF_600 | enchanting_table_top | gf_enchanting_table_top
+GF_601 | end_portal_frame_eye | gf_end_portal_frame_eye
+GF_602 | end_portal_frame_side | gf_end_portal_frame_side
+GF_603 | end_portal_frame_top | gf_end_portal_frame_top
+GF_604 | end_rod | gf_end_rod
+GF_605 | end_stone | gf_end_stone
+GF_606 | end_stone_bricks | gf_end_stone_bricks
+GF_607 | exposed_chiseled_copper | gf_exposed_chiseled_copper
+GF_608 | exposed_copper | gf_exposed_copper
+GF_609 | exposed_copper_bars | gf_exposed_copper_bars
+GF_610 | exposed_copper_bars_top | gf_exposed_copper_bars_top
+GF_611 | exposed_copper_bulb | gf_exposed_copper_bulb
+GF_612 | exposed_copper_bulb_lit | gf_exposed_copper_bulb_lit
+GF_613 | exposed_copper_bulb_lit_powered | gf_exposed_copper_bulb_lit_powered
+GF_614 | exposed_copper_bulb_lit_powered2 | gf_exposed_copper_bulb_lit_powered2
+GF_615 | exposed_copper_bulb_lit2 | gf_exposed_copper_bulb_lit2
+GF_616 | exposed_copper_bulb_powered | gf_exposed_copper_bulb_powered
+GF_617 | exposed_copper_bulb_powered2 | gf_exposed_copper_bulb_powered2
+GF_618 | exposed_copper_bulb2 | gf_exposed_copper_bulb2
+GF_619 | exposed_copper_chain | gf_exposed_copper_chain
+GF_620 | exposed_copper_door_bottom | gf_exposed_copper_door_bottom
+GF_621 | exposed_copper_door_top | gf_exposed_copper_door_top
+GF_622 | exposed_copper_grate | gf_exposed_copper_grate
+GF_623 | exposed_copper_grate2 | gf_exposed_copper_grate2
+GF_624 | exposed_copper_lantern | gf_exposed_copper_lantern
+GF_625 | exposed_copper_trapdoor | gf_exposed_copper_trapdoor
+GF_626 | exposed_cut_copper | gf_exposed_cut_copper
+GF_627 | exposed_lightning_rod | gf_exposed_lightning_rod
+GF_628 | farmland | gf_farmland
+GF_629 | farmland_damp | gf_farmland_damp
+GF_630 | farmland_moist | gf_farmland_moist
+GF_631 | fern | gf_fern
+GF_632 | fire_0 | gf_fire_0
+GF_633 | fire_1 | gf_fire_1
+GF_634 | fire_coral | gf_fire_coral
+GF_635 | fire_coral_block | gf_fire_coral_cube
+GF_636 | fire_coral_fan | gf_fire_coral_fan
+GF_637 | firefly_bush | gf_firefly_bush
+GF_638 | firefly_bush_e | gf_firefly_bush_e
+GF_639 | firefly_bush_tall | gf_firefly_bush_tall
+GF_640 | flame | gf_flame
+GF_641 | fletching_table_front | gf_fletching_table_front
+GF_642 | fletching_table_side | gf_fletching_table_side
+GF_643 | fletching_table_top | gf_fletching_table_top
+GF_644 | flower_pot | gf_flower_pot
+GF_645 | flowering_azalea_leaves | gf_flowering_azalea_leaves
+GF_646 | flowering_azalea_side | gf_flowering_azalea_side
+GF_647 | flowering_azalea_top | gf_flowering_azalea_top
+GF_648 | fn | gf_fn
+GF_649 | frogspawn | gf_frogspawn
+GF_650 | frosted_ice_0 | gf_frosted_ice_0
+GF_651 | frosted_ice_1 | gf_frosted_ice_1
+GF_652 | frosted_ice_2 | gf_frosted_ice_2
+GF_653 | frosted_ice_3 | gf_frosted_ice_3
+GF_654 | fs | gf_fs
+GF_655 | furnace_front | gf_furnace_front
+GF_656 | furnace_front_on | gf_furnace_front_on
+GF_657 | furnace_side | gf_furnace_side
+GF_658 | furnace_top | gf_furnace_top
+GF_659 | gilded_blackstone | gf_gilded_blackstone
+GF_660 | glass | gf_glass
+GF_661 | glass_pane | gf_glass_pane
+GF_662 | glass_pane_top | gf_glass_pane_top
+GF_663 | glass_seams | gf_glass_seams
+GF_664 | glow_item_frame | gf_glow_item_frame
+GF_665 | glow_lichen | gf_glow_lichen
+GF_666 | glowstone | gf_glowstone
+GF_667 | gn | gf_gn
+GF_668 | gold_block | gf_gold_cube
+GF_669 | gold_ore | gf_gold_vein
+GF_670 | granite | gf_granite
+GF_671 | grass | gf_grass
+GF_672 | grass_block_side | gf_grass_block_side
+GF_673 | grass_block_side_overlay | gf_grass_block_side_overlay
+GF_674 | grass_block_snow | gf_grass_block_snow
+GF_675 | grass_block_snow_overlay | gf_grass_block_snow_overlay
+GF_676 | grass_block_top | gf_grass_block_top
+GF_677 | grass_path_side | gf_grass_path_side
+GF_678 | grass_path_top | gf_grass_path_top
+GF_679 | gravel | gf_gravel
+GF_680 | gray_candle | gf_gray_candle
+GF_681 | gray_candle_lit | gf_gray_candle_lit
+GF_682 | gray_concrete | gf_gray_concrete
+GF_683 | gray_concrete_powder | gf_gray_concrete_powder
+GF_684 | gray_glazed_terracotta | gf_gray_glazed_terracotta
+GF_685 | gray_shulker_box | gf_gray_shulker_box
+GF_686 | gray_stained_glass | gf_gray_stained_glass
+GF_687 | gray_stained_glass_pane_top | gf_gray_stained_glass_pane_top
+GF_688 | gray_stained_glass_seams | gf_gray_stained_glass_seams
+GF_689 | gray_terracotta | gf_gray_terracotta
+GF_690 | gray_wool | gf_gray_wool
+GF_691 | green_candle | gf_green_candle
+GF_692 | green_candle_lit | gf_green_candle_lit
+GF_693 | green_concrete | gf_green_concrete
+GF_694 | green_concrete_powder | gf_green_concrete_powder
+GF_695 | green_glazed_terracotta | gf_green_glazed_terracotta
+GF_696 | green_shulker_box | gf_green_shulker_box
+GF_697 | green_stained_glass | gf_green_stained_glass
+GF_698 | green_stained_glass_pane_top | gf_green_stained_glass_pane_top
+GF_699 | green_stained_glass_seams | gf_green_stained_glass_seams
+GF_700 | green_terracotta | gf_green_terracotta
+GF_701 | green_wool | gf_green_wool
+GF_702 | grindstone_pivot | gf_grindstone_pivot
+GF_703 | grindstone_round | gf_grindstone_round
+GF_704 | grindstone_side | gf_grindstone_side
+GF_705 | gs | gf_gs
+GF_706 | hanging_roots | gf_hanging_roots
+GF_707 | hay_block_side | gf_hay_block_side
+GF_708 | hay_block_top | gf_hay_block_top
+GF_709 | heavy_core | gf_heavy_core
+GF_710 | honey_block_bottom | gf_honey_block_bottom
+GF_711 | honey_block_side | gf_honey_block_side
+GF_712 | honey_block_top | gf_honey_block_top
+GF_713 | honeycomb_block | gf_honeycomb_cube
+GF_714 | hopper_botttom | gf_hopper_botttom
+GF_715 | hopper_inside | gf_hopper_inside
+GF_716 | hopper_outside | gf_hopper_outside
+GF_717 | hopper_pipe | gf_hopper_pipe
+GF_718 | hopper_top | gf_hopper_top
+GF_719 | horn_coral | gf_horn_coral
+GF_720 | horn_coral_block | gf_horn_coral_cube
+GF_721 | horn_coral_fan | gf_horn_coral_fan
+GF_722 | ice | gf_ice
+GF_723 | iron_bars | gf_iron_bars
+GF_724 | iron_bars_top | gf_iron_bars_top
+GF_725 | iron_block | gf_iron_cube
+GF_726 | iron_chain | gf_iron_chain
+GF_727 | iron_door_bottom | gf_iron_door_bottom
+GF_728 | iron_door_top | gf_iron_door_top
+GF_729 | iron_ore | gf_iron_vein
+GF_730 | iron_trapdoor | gf_iron_trapdoor
+GF_731 | item_frame | gf_item_frame
+GF_732 | jack_o_lantern | gf_jack_o_lantern
+GF_733 | jack_o_lantern_top | gf_jack_o_lantern_top
+GF_734 | jigsaw_bottom | gf_jigsaw_bottom
+GF_735 | jigsaw_lock | gf_jigsaw_lock
+GF_736 | jigsaw_side | gf_jigsaw_side
+GF_737 | jigsaw_top | gf_jigsaw_top
+GF_738 | jukebox_side | gf_jukebox_side
+GF_739 | jukebox_top | gf_jukebox_top
+GF_740 | jungle_door_bottom | gf_jungle_door_bottom
+GF_741 | jungle_door_top | gf_jungle_door_top
+GF_742 | jungle_leaves | gf_jungle_leaves
+GF_743 | jungle_log | gf_jungle_log
+GF_744 | jungle_log_top | gf_jungle_log_top
+GF_745 | jungle_planks | gf_jungle_planks
+GF_746 | jungle_sapling | gf_jungle_sapling
+GF_747 | jungle_trapdoor | gf_jungle_trapdoor
+GF_748 | kelp | gf_kelp
+GF_749 | kelp_plant | gf_kelp_plant
+GF_750 | kelp_surface | gf_kelp_surface
+GF_751 | ladder | gf_ladder
+GF_752 | lantern | gf_lantern
+GF_753 | lapis_block | gf_lapis_cube
+GF_754 | lapis_ore | gf_lapis_vein
+GF_755 | large_amethyst_bud | gf_large_amethyst_bud
+GF_756 | large_fern_bottom | gf_large_fern_bottom
+GF_757 | large_fern_top | gf_large_fern_top
+GF_758 | lava_flow | gf_lava_flow
+GF_759 | lava_still | gf_lava_still
+GF_760 | leaf_litter | gf_leaf_litter
+GF_761 | leaf_litter2 | gf_leaf_litter2
+GF_762 | leaf_litter3 | gf_leaf_litter3
+GF_763 | leaf_litter4 | gf_leaf_litter4
+GF_764 | lectern_base | gf_lectern_base
+GF_765 | lectern_bottom | gf_lectern_bottom
+GF_766 | lectern_front | gf_lectern_front
+GF_767 | lectern_sides | gf_lectern_sides
+GF_768 | lectern_top | gf_lectern_top
+GF_769 | lever | gf_lever
+GF_770 | light_blue_candle | gf_light_blue_candle
+GF_771 | light_blue_candle_lit | gf_light_blue_candle_lit
+GF_772 | light_blue_concrete | gf_light_blue_concrete
+GF_773 | light_blue_concrete_powder | gf_light_blue_concrete_powder
+GF_774 | light_blue_glazed_terracotta | gf_light_blue_glazed_terracotta
+GF_775 | light_blue_shulker_box | gf_light_blue_shulker_box
+GF_776 | light_blue_stained_glass | gf_light_blue_stained_glass
+GF_777 | light_blue_stained_glass_pane_top | gf_light_blue_stained_glass_pane_top
+GF_778 | light_blue_stained_glass_seams | gf_light_blue_stained_glass_seams
+GF_779 | light_blue_terracotta | gf_light_blue_terracotta
+GF_780 | light_blue_wool | gf_light_blue_wool
+GF_781 | light_gray_candle | gf_light_gray_candle
+GF_782 | light_gray_candle_lit | gf_light_gray_candle_lit
+GF_783 | light_gray_concrete | gf_light_gray_concrete
+GF_784 | light_gray_concrete_powder | gf_light_gray_concrete_powder
+GF_785 | light_gray_glazed_terracotta | gf_light_gray_glazed_terracotta
+GF_786 | light_gray_shulker_box | gf_light_gray_shulker_box
+GF_787 | light_gray_stained_glass | gf_light_gray_stained_glass
+GF_788 | light_gray_stained_glass_pane_top | gf_light_gray_stained_glass_pane_top
+GF_789 | light_gray_stained_glass_seams | gf_light_gray_stained_glass_seams
+GF_790 | light_gray_terracotta | gf_light_gray_terracotta
+GF_791 | light_gray_wool | gf_light_gray_wool
+GF_792 | lightning_rod | gf_lightning_rod
+GF_793 | lightning_rod_on | gf_lightning_rod_on
+GF_794 | lilac_bottom | gf_lilac_bottom
+GF_795 | lilac_top | gf_lilac_top
+GF_796 | lily | gf_lily
+GF_797 | lily_of_the_valley | gf_lily_of_the_valley
+GF_798 | lily_pad | gf_lily_pad
+GF_799 | lime_candle | gf_lime_candle
+GF_800 | lime_candle_lit | gf_lime_candle_lit
+GF_801 | lime_concrete | gf_lime_concrete
+GF_802 | lime_concrete_powder | gf_lime_concrete_powder
+GF_803 | lime_glazed_terracotta | gf_lime_glazed_terracotta
+GF_804 | lime_shulker_box | gf_lime_shulker_box
+GF_805 | lime_stained_glass | gf_lime_stained_glass
+GF_806 | lime_stained_glass_pane_top | gf_lime_stained_glass_pane_top
+GF_807 | lime_stained_glass_seams | gf_lime_stained_glass_seams
+GF_808 | lime_terracotta | gf_lime_terracotta
+GF_809 | lime_wool | gf_lime_wool
+GF_810 | litter | gf_litter
+GF_811 | lodestone_north | gf_lodestone_north
+GF_812 | lodestone_side | gf_lodestone_side
+GF_813 | lodestone_top | gf_lodestone_top
+GF_814 | loom_bottom | gf_loom_bottom
+GF_815 | loom_front | gf_loom_front
+GF_816 | loom_side | gf_loom_side
+GF_817 | loom_top | gf_loom_top
+GF_818 | magenta_candle | gf_magenta_candle
+GF_819 | magenta_candle_lit | gf_magenta_candle_lit
+GF_820 | magenta_concrete | gf_magenta_concrete
+GF_821 | magenta_concrete_powder | gf_magenta_concrete_powder
+GF_822 | magenta_glazed_terracotta | gf_magenta_glazed_terracotta
+GF_823 | magenta_shulker_box | gf_magenta_shulker_box
+GF_824 | magenta_stained_glass | gf_magenta_stained_glass
+GF_825 | magenta_stained_glass_pane_top | gf_magenta_stained_glass_pane_top
+GF_826 | magenta_stained_glass_seams | gf_magenta_stained_glass_seams
+GF_827 | magenta_terracotta | gf_magenta_terracotta
+GF_828 | magenta_wool | gf_magenta_wool
+GF_829 | magma | gf_magma
+GF_830 | magma_side | gf_magma_side
+GF_831 | mangrove_door_bottom | gf_mangrove_door_bottom
+GF_832 | mangrove_door_top | gf_mangrove_door_top
+GF_833 | mangrove_leaves | gf_mangrove_leaves
+GF_834 | mangrove_log | gf_mangrove_log
+GF_835 | mangrove_log_top | gf_mangrove_log_top
+GF_836 | mangrove_planks | gf_mangrove_planks
+GF_837 | mangrove_propagule | gf_mangrove_propagule
+GF_838 | mangrove_propagule_hanging | gf_mangrove_propagule_hanging
+GF_839 | mangrove_roots_side | gf_mangrove_roots_side
+GF_840 | mangrove_roots_splay | gf_mangrove_roots_splay
+GF_841 | mangrove_roots_top | gf_mangrove_roots_top
+GF_842 | mangrove_trapdoor | gf_mangrove_trapdoor
+GF_843 | medium_amethyst_bud | gf_medium_amethyst_bud
+GF_844 | melon_side | gf_melon_side
+GF_845 | melon_stem | gf_melon_stem
+GF_846 | melon_top | gf_melon_top
+GF_847 | moss_block | gf_moss_cube
+GF_848 | moss_skirt | gf_moss_skirt
+GF_849 | mossy_cobblestone | gf_mossy_cobblestone
+GF_850 | mossy_stone_bricks | gf_mossy_stone_bricks
+GF_851 | mud | gf_mud
+GF_852 | mud_bricks | gf_mud_bricks
+GF_853 | muddy_mangrove_roots_side | gf_muddy_mangrove_roots_side
+GF_854 | muddy_mangrove_roots_top | gf_muddy_mangrove_roots_top
+GF_855 | mushroom_block_inside | gf_mushroom_block_inside
+GF_856 | mushroom_stem | gf_mushroom_stem
+GF_857 | mycelium_side | gf_mycelium_side
+GF_858 | mycelium_side_overlay | gf_mycelium_side_overlay
+GF_859 | mycelium_top | gf_mycelium_top
+GF_860 | nether_bricks | gf_nether_bricks
+GF_861 | nether_bricks_post | gf_nether_bricks_post
+GF_862 | nether_gold_ore | gf_nether_gold_vein
+GF_863 | nether_portal | gf_nether_portal
+GF_864 | nether_quartz_ore | gf_nether_quartz_vein
+GF_865 | nether_sprouts | gf_nether_sprouts
+GF_866 | nether_wart_block | gf_nether_wart_cube
+GF_867 | nether_wart_stage0 | gf_nether_wart_stage0
+GF_868 | nether_wart_stage1 | gf_nether_wart_stage1
+GF_869 | nether_wart_stage2 | gf_nether_wart_stage2
+GF_870 | netherite_block | gf_netherite_cube
+GF_871 | netherrack | gf_netherrack
+GF_872 | note_block | gf_note_cube
+GF_873 | note_block_bottom | gf_note_block_bottom
+GF_874 | note_block2 | gf_note_block2
+GF_875 | note_block3 | gf_note_block3
+GF_876 | oak_door_bottom | gf_oak_door_bottom
+GF_877 | oak_door_top | gf_oak_door_top
+GF_878 | oak_leaves | gf_oak_leaves
+GF_879 | oak_log | gf_oak_log
+GF_880 | oak_log_top | gf_oak_log_top
+GF_881 | oak_planks | gf_oak_planks
+GF_882 | oak_sapling | gf_oak_sapling
+GF_883 | oak_trapdoor | gf_oak_trapdoor
+GF_884 | observer_back | gf_observer_back
+GF_885 | observer_back_on | gf_observer_back_on
+GF_886 | observer_front | gf_observer_front
+GF_887 | observer_side | gf_observer_side
+GF_888 | observer_top | gf_observer_top
+GF_889 | observer_top_on | gf_observer_top_on
+GF_890 | obsidian | gf_obsidian
+GF_891 | ochre_froglight_side | gf_ochre_froglight_side
+GF_892 | open_eyeblossom | gf_open_eyeblossom
+GF_893 | open_eyeblossom_emissive | gf_open_eyeblossom_emissive
+GF_894 | orange_candle | gf_orange_candle
+GF_895 | orange_candle_lit | gf_orange_candle_lit
+GF_896 | orange_concrete | gf_orange_concrete
+GF_897 | orange_concrete_powder | gf_orange_concrete_powder
+GF_898 | orange_glazed_terracotta | gf_orange_glazed_terracotta
+GF_899 | orange_shulker_box | gf_orange_shulker_box
+GF_900 | orange_stained_glass | gf_orange_stained_glass
+GF_901 | orange_stained_glass_pane_top | gf_orange_stained_glass_pane_top
+GF_902 | orange_stained_glass_seams | gf_orange_stained_glass_seams
+GF_903 | orange_terracotta | gf_orange_terracotta
+GF_904 | orange_tulip | gf_orange_tulip
+GF_905 | orange_wool | gf_orange_wool
+GF_906 | oxeye_daisy | gf_oxeye_daisy
+GF_907 | oxidized_chiseled_copper | gf_oxidized_chiseled_copper
+GF_908 | oxidized_copper | gf_oxidized_copper
+GF_909 | oxidized_copper_bars | gf_oxidized_copper_bars
+GF_910 | oxidized_copper_bars_top | gf_oxidized_copper_bars_top
+GF_911 | oxidized_copper_bulb | gf_oxidized_copper_bulb
+GF_912 | oxidized_copper_bulb_lit | gf_oxidized_copper_bulb_lit
+GF_913 | oxidized_copper_bulb_lit_powered | gf_oxidized_copper_bulb_lit_powered
+GF_914 | oxidized_copper_bulb_lit_powered2 | gf_oxidized_copper_bulb_lit_powered2
+GF_915 | oxidized_copper_bulb_lit2 | gf_oxidized_copper_bulb_lit2
+GF_916 | oxidized_copper_bulb_powered | gf_oxidized_copper_bulb_powered
+GF_917 | oxidized_copper_bulb_powered2 | gf_oxidized_copper_bulb_powered2
+GF_918 | oxidized_copper_bulb2 | gf_oxidized_copper_bulb2
+GF_919 | oxidized_copper_chain | gf_oxidized_copper_chain
+GF_920 | oxidized_copper_door_bottom | gf_oxidized_copper_door_bottom
+GF_921 | oxidized_copper_door_top | gf_oxidized_copper_door_top
+GF_922 | oxidized_copper_grate | gf_oxidized_copper_grate
+GF_923 | oxidized_copper_grate2 | gf_oxidized_copper_grate2
+GF_924 | oxidized_copper_lantern | gf_oxidized_copper_lantern
+GF_925 | oxidized_copper_trapdoor | gf_oxidized_copper_trapdoor
+GF_926 | oxidized_cut_copper | gf_oxidized_cut_copper
+GF_927 | oxidized_lightning_rod | gf_oxidized_lightning_rod
+GF_928 | packed_ice | gf_packed_ice
+GF_929 | packed_mud | gf_packed_mud
+GF_930 | pale_hanging_moss | gf_pale_hanging_moss
+GF_931 | pale_hanging_moss_tip | gf_pale_hanging_moss_tip
+GF_932 | pale_moss_block | gf_pale_moss_cube
+GF_933 | pale_moss_carpet_side_small | gf_pale_moss_carpet_side_small
+GF_934 | pale_moss_carpet_side_tall | gf_pale_moss_carpet_side_tall
+GF_935 | pale_moss_skirt | gf_pale_moss_skirt
+GF_936 | pale_oak_door_bottom | gf_pale_oak_door_bottom
+GF_937 | pale_oak_door_top | gf_pale_oak_door_top
+GF_938 | pale_oak_leaves | gf_pale_oak_leaves
+GF_939 | pale_oak_log | gf_pale_oak_log
+GF_940 | pale_oak_log_top | gf_pale_oak_log_top
+GF_941 | pale_oak_planks | gf_pale_oak_planks
+GF_942 | pale_oak_sapling | gf_pale_oak_sapling
+GF_943 | pale_oak_trapdoor | gf_pale_oak_trapdoor
+GF_944 | pearlescent_froglight_side | gf_pearlescent_froglight_side
+GF_945 | peony_bottom | gf_peony_bottom
+GF_946 | peony_top | gf_peony_top
+GF_947 | pink_candle | gf_pink_candle
+GF_948 | pink_candle_lit | gf_pink_candle_lit
+GF_949 | pink_concrete | gf_pink_concrete
+GF_950 | pink_concrete_powder | gf_pink_concrete_powder
+GF_951 | pink_glazed_terracotta | gf_pink_glazed_terracotta
+GF_952 | pink_petals | gf_pink_petals
+GF_953 | pink_petals_stem | gf_pink_petals_stem
+GF_954 | pink_shulker_box | gf_pink_shulker_box
+GF_955 | pink_stained_glass | gf_pink_stained_glass
+GF_956 | pink_stained_glass_pane_top | gf_pink_stained_glass_pane_top
+GF_957 | pink_stained_glass_seams | gf_pink_stained_glass_seams
+GF_958 | pink_terracotta | gf_pink_terracotta
+GF_959 | pink_tulip | gf_pink_tulip
+GF_960 | pink_wool | gf_pink_wool
+GF_961 | piston | gf_piston
+GF_962 | piston_bottom | gf_piston_bottom
+GF_963 | piston_inner | gf_piston_inner
+GF_964 | piston_side | gf_piston_side
+GF_965 | piston_top | gf_piston_top
+GF_966 | piston_top_sticky | gf_piston_top_sticky
+GF_967 | pitcher_crop_bottom_stage_0 | gf_pitcher_crop_bottom_stage_0
+GF_968 | pitcher_crop_bottom_stage_1 | gf_pitcher_crop_bottom_stage_1
+GF_969 | pitcher_crop_bottom_stage_2 | gf_pitcher_crop_bottom_stage_2
+GF_970 | pitcher_crop_bottom_stage_3 | gf_pitcher_crop_bottom_stage_3
+GF_971 | pitcher_crop_bottom_stage_4 | gf_pitcher_crop_bottom_stage_4
+GF_972 | pitcher_crop_pot_stage_1 | gf_pitcher_crop_pot_stage_1
+GF_973 | pitcher_crop_pot_stage_2 | gf_pitcher_crop_pot_stage_2
+GF_974 | pitcher_crop_pot_stage_3 | gf_pitcher_crop_pot_stage_3
+GF_975 | pitcher_crop_pot_stage_4 | gf_pitcher_crop_pot_stage_4
+GF_976 | pitcher_crop_pot_stage_5 | gf_pitcher_crop_pot_stage_5
+GF_977 | pitcher_crop_top_stage_1 | gf_pitcher_crop_top_stage_1
+GF_978 | pitcher_crop_top_stage_2 | gf_pitcher_crop_top_stage_2
+GF_979 | pitcher_crop_top_stage_3 | gf_pitcher_crop_top_stage_3
+GF_980 | pitcher_crop_top_stage_4 | gf_pitcher_crop_top_stage_4
+GF_981 | pitcher_foliage | gf_pitcher_foliage
+GF_982 | podzol_side | gf_podzol_side
+GF_983 | podzol_top | gf_podzol_top
+GF_984 | pointed_dripstone_down_base | gf_pointed_dripstone_down_base
+GF_985 | pointed_dripstone_down_frustum | gf_pointed_dripstone_down_frustum
+GF_986 | pointed_dripstone_down_middle | gf_pointed_dripstone_down_middle
+GF_987 | pointed_dripstone_down_tip | gf_pointed_dripstone_down_tip
+GF_988 | pointed_dripstone_down_tip_merge | gf_pointed_dripstone_down_tip_merge
+GF_989 | pointed_dripstone_up_base | gf_pointed_dripstone_up_base
+GF_990 | pointed_dripstone_up_frustum | gf_pointed_dripstone_up_frustum
+GF_991 | pointed_dripstone_up_middle | gf_pointed_dripstone_up_middle
+GF_992 | pointed_dripstone_up_tip | gf_pointed_dripstone_up_tip
+GF_993 | pointed_dripstone_up_tip_merge | gf_pointed_dripstone_up_tip_merge
+GF_994 | polished_andesite | gf_polished_andesite
+GF_995 | polished_andesite_slab | gf_polished_andesite_slab
+GF_996 | polished_basalt_side | gf_polished_basalt_side
+GF_997 | polished_basalt_top | gf_polished_basalt_top
+GF_998 | polished_blackstone | gf_polished_blackstone
+GF_999 | polished_blackstone_bricks | gf_polished_blackstone_bricks
+GF_1000 | polished_deepslate | gf_polished_deepslate
+GF_1001 | polished_diorite | gf_polished_diorite
+GF_1002 | polished_diorite_slab | gf_polished_diorite_slab
+GF_1003 | polished_granite | gf_polished_granite
+GF_1004 | polished_granite_slab | gf_polished_granite_slab
+GF_1005 | polished_tuff | gf_polished_tuff
+GF_1006 | polished_tuff_slab | gf_polished_tuff_slab
+GF_1007 | poppy | gf_poppy
+GF_1008 | portal | gf_portal
+GF_1009 | potatoes_stage0 | gf_potatoes_stage0
+GF_1010 | potatoes_stage1 | gf_potatoes_stage1
+GF_1011 | potatoes_stage2 | gf_potatoes_stage2
+GF_1012 | potatoes_stage3 | gf_potatoes_stage3
+GF_1013 | powder_snow_inside | gf_powder_snow_inside
+GF_1014 | powered_rail | gf_powered_rail
+GF_1015 | powered_rail_on | gf_powered_rail_on
+GF_1016 | prismarine | gf_prismarine
+GF_1017 | prismarine_bricks | gf_prismarine_bricks
+GF_1018 | pumpkin_bottom | gf_pumpkin_bottom
+GF_1019 | pumpkin_side | gf_pumpkin_side
+GF_1020 | pumpkin_stem | gf_pumpkin_stem
+GF_1021 | pumpkin_top | gf_pumpkin_top
+GF_1022 | purple_candle | gf_purple_candle
+GF_1023 | purple_candle_lit | gf_purple_candle_lit
+GF_1024 | purple_concrete | gf_purple_concrete
+GF_1025 | purple_concrete_powder | gf_purple_concrete_powder
+GF_1026 | purple_glazed_terracotta | gf_purple_glazed_terracotta
+GF_1027 | purple_shulker_box | gf_purple_shulker_box
+GF_1028 | purple_stained_glass | gf_purple_stained_glass
+GF_1029 | purple_stained_glass_pane_top | gf_purple_stained_glass_pane_top
+GF_1030 | purple_stained_glass_seams | gf_purple_stained_glass_seams
+GF_1031 | purple_terracotta | gf_purple_terracotta
+GF_1032 | purple_wool | gf_purple_wool
+GF_1033 | purpur_block | gf_purpur_cube
+GF_1034 | purpur_pillar | gf_purpur_pillar
+GF_1035 | purpur_pillar_top | gf_purpur_pillar_top
+GF_1036 | quartz_block_bottom | gf_quartz_block_bottom
+GF_1037 | quartz_block_side | gf_quartz_block_side
+GF_1038 | quartz_block_top | gf_quartz_block_top
+GF_1039 | quartz_bricks | gf_quartz_bricks
+GF_1040 | quartz_pillar | gf_quartz_pillar
+GF_1041 | quartz_pillar_top | gf_quartz_pillar_top
+GF_1042 | rail | gf_rail
+GF_1043 | rail_corner | gf_rail_corner
+GF_1044 | rat | gf_rat
+GF_1045 | raw_copper_block | gf_raw_copper_cube
+GF_1046 | raw_gold_block | gf_raw_gold_cube
+GF_1047 | raw_iron_block | gf_raw_iron_cube
+GF_1048 | red_candle | gf_red_candle
+GF_1049 | red_candle_lit | gf_red_candle_lit
+GF_1050 | red_concrete | gf_red_concrete
+GF_1051 | red_concrete_powder | gf_red_concrete_powder
+GF_1052 | red_glazed_terracotta | gf_red_glazed_terracotta
+GF_1053 | red_mushroom | gf_red_mushroom
+GF_1054 | red_mushroom_block | gf_red_mushroom_cube
+GF_1055 | red_nether_bricks | gf_red_nether_bricks
+GF_1056 | red_sand | gf_red_sand
+GF_1057 | red_sandstone | gf_red_sandstone
+GF_1058 | red_sandstone_bottom | gf_red_sandstone_bottom
+GF_1059 | red_sandstone_smooth | gf_red_sandstone_smooth
+GF_1060 | red_sandstone_top | gf_red_sandstone_top
+GF_1061 | red_sandstone_wall | gf_red_sandstone_wall
+GF_1062 | red_shulker_box | gf_red_shulker_box
+GF_1063 | red_stained_glass | gf_red_stained_glass
+GF_1064 | red_stained_glass_pane_top | gf_red_stained_glass_pane_top
+GF_1065 | red_stained_glass_seams | gf_red_stained_glass_seams
+GF_1066 | red_terracotta | gf_red_terracotta
+GF_1067 | red_tulip | gf_red_tulip
+GF_1068 | red_wool | gf_red_wool
+GF_1069 | redstone_block | gf_redstone_cube
+GF_1070 | redstone_dust_dot | gf_redstone_dust_dot
+GF_1071 | redstone_dust_dot_off | gf_redstone_dust_dot_off
+GF_1072 | redstone_dust_line0 | gf_redstone_dust_line0
+GF_1073 | redstone_dust_line0_off | gf_redstone_dust_line0_off
+GF_1074 | redstone_dust_line1 | gf_redstone_dust_line1
+GF_1075 | redstone_dust_line1_off | gf_redstone_dust_line1_off
+GF_1076 | redstone_lamp | gf_redstone_lamp
+GF_1077 | redstone_lamp_on | gf_redstone_lamp_on
+GF_1078 | redstone_ore | gf_redstone_vein
+GF_1079 | redstone_torch | gf_redstone_torch
+GF_1080 | redstone_torch_off | gf_redstone_torch_off
+GF_1081 | reinforced_deepslate_side | gf_reinforced_deepslate_side
+GF_1082 | reinforced_deepslate_top | gf_reinforced_deepslate_top
+GF_1083 | repeater | gf_repeater
+GF_1084 | repeater_on | gf_repeater_on
+GF_1085 | repeater_on_glow | gf_repeater_on_glow
+GF_1086 | repeating_command_block_back | gf_repeating_command_block_back
+GF_1087 | repeating_command_block_conditional | gf_repeating_command_block_conditional
+GF_1088 | repeating_command_block_front | gf_repeating_command_block_front
+GF_1089 | repeating_command_block_side | gf_repeating_command_block_side
+GF_1090 | resin_block | gf_resin_cube
+GF_1091 | resin_bricks | gf_resin_bricks
+GF_1092 | resin_clump | gf_resin_clump
+GF_1093 | respawn_anchor | gf_respawn_anchor
+GF_1094 | respawn_anchor_bottom | gf_respawn_anchor_bottom
+GF_1095 | respawn_anchor_off | gf_respawn_anchor_off
+GF_1096 | respawn_anchor_side0 | gf_respawn_anchor_side0
+GF_1097 | respawn_anchor_side1 | gf_respawn_anchor_side1
+GF_1098 | respawn_anchor_side2 | gf_respawn_anchor_side2
+GF_1099 | respawn_anchor_side3 | gf_respawn_anchor_side3
+GF_1100 | respawn_anchor_side4 | gf_respawn_anchor_side4
+GF_1101 | respawn_anchor_top | gf_respawn_anchor_top
+GF_1102 | respawn_anchor_top_off | gf_respawn_anchor_top_off
+GF_1103 | rooted_dirt | gf_rooted_dirt
+GF_1104 | rose_bush_bottom | gf_rose_bush_bottom
+GF_1105 | rose_bush_top | gf_rose_bush_top
+GF_1106 | sand | gf_sand
+GF_1107 | sandstone | gf_sandstone
+GF_1108 | sandstone_bottom | gf_sandstone_bottom
+GF_1109 | sandstone_smooth | gf_sandstone_smooth
+GF_1110 | sandstone_top | gf_sandstone_top
+GF_1111 | sandstone_wall | gf_sandstone_wall
+GF_1112 | scaffolding_bottom | gf_scaffolding_bottom
+GF_1113 | scaffolding_side | gf_scaffolding_side
+GF_1114 | scaffolding_top | gf_scaffolding_top
+GF_1115 | sculk | gf_sculk
+GF_1116 | sculk_catalyst_bottom | gf_sculk_catalyst_bottom
+GF_1117 | sculk_catalyst_side | gf_sculk_catalyst_side
+GF_1118 | sculk_catalyst_side_bloom | gf_sculk_catalyst_side_bloom
+GF_1119 | sculk_catalyst_top | gf_sculk_catalyst_top
+GF_1120 | sculk_catalyst_top_bloom | gf_sculk_catalyst_top_bloom
+GF_1121 | sculk_sensor_tendril_active | gf_sculk_sensor_tendril_active
+GF_1122 | sculk_sensor_tendril_inactive | gf_sculk_sensor_tendril_inactive
+GF_1123 | sculk_vein | gf_sculk_vein
+GF_1124 | sculk_vein2 | gf_sculk_vein2
+GF_1125 | sea_lantern | gf_sea_lantern
+GF_1126 | sea_pickle | gf_sea_pickle
+GF_1127 | seagrass | gf_seagrass
+GF_1128 | short_dry_grass | gf_short_dry_grass
+GF_1129 | short_grass | gf_short_grass
+GF_1130 | shrieker_mouth | gf_shrieker_mouth
+GF_1131 | shrieker_mouth2 | gf_shrieker_mouth2
+GF_1132 | shrieker_skull | gf_shrieker_skull
+GF_1133 | shrieker_skull_top | gf_shrieker_skull_top
+GF_1134 | shroomlight | gf_shroomlight
+GF_1135 | shulker_box | gf_shulker_box
+GF_1136 | slime | gf_slime
+GF_1137 | slime_block | gf_slime_cube
+GF_1138 | slime_core | gf_slime_core
+GF_1139 | small_amethyst_bud | gf_small_amethyst_bud
+GF_1140 | small_dripleaf_side | gf_small_dripleaf_side
+GF_1141 | small_dripleaf_stem_bottom | gf_small_dripleaf_stem_bottom
+GF_1142 | small_dripleaf_stem_top | gf_small_dripleaf_stem_top
+GF_1143 | small_dripleaf_top | gf_small_dripleaf_top
+GF_1144 | smithing_table_front | gf_smithing_table_front
+GF_1145 | smithing_table_side | gf_smithing_table_side
+GF_1146 | smithing_table_top | gf_smithing_table_top
+GF_1147 | smoker_bottom | gf_smoker_bottom
+GF_1148 | smoker_front | gf_smoker_front
+GF_1149 | smoker_front_on | gf_smoker_front_on
+GF_1150 | smoker_side | gf_smoker_side
+GF_1151 | smoker_top | gf_smoker_top
+GF_1152 | smooth_basalt | gf_smooth_basalt
+GF_1153 | smooth_stone | gf_smooth_stone
+GF_1154 | smooth_stone_slab_side | gf_smooth_stone_slab_side
+GF_1155 | sniffer_egg_not_cracked_bottom | gf_sniffer_egg_not_cracked_bottom
+GF_1156 | sniffer_egg_not_cracked_east | gf_sniffer_egg_not_cracked_east
+GF_1157 | sniffer_egg_not_cracked_north | gf_sniffer_egg_not_cracked_north
+GF_1158 | sniffer_egg_not_cracked_south | gf_sniffer_egg_not_cracked_south
+GF_1159 | sniffer_egg_not_cracked_top | gf_sniffer_egg_not_cracked_top
+GF_1160 | sniffer_egg_not_cracked_west | gf_sniffer_egg_not_cracked_west
+GF_1161 | sniffer_egg_slightly_cracked_bottom | gf_sniffer_egg_slightly_cracked_bottom
+GF_1162 | sniffer_egg_slightly_cracked_east | gf_sniffer_egg_slightly_cracked_east
+GF_1163 | sniffer_egg_slightly_cracked_north | gf_sniffer_egg_slightly_cracked_north
+GF_1164 | sniffer_egg_slightly_cracked_south | gf_sniffer_egg_slightly_cracked_south
+GF_1165 | sniffer_egg_slightly_cracked_top | gf_sniffer_egg_slightly_cracked_top
+GF_1166 | sniffer_egg_slightly_cracked_west | gf_sniffer_egg_slightly_cracked_west
+GF_1167 | sniffer_egg_very_cracked_bottom | gf_sniffer_egg_very_cracked_bottom
+GF_1168 | sniffer_egg_very_cracked_east | gf_sniffer_egg_very_cracked_east
+GF_1169 | sniffer_egg_very_cracked_north | gf_sniffer_egg_very_cracked_north
+GF_1170 | sniffer_egg_very_cracked_south | gf_sniffer_egg_very_cracked_south
+GF_1171 | sniffer_egg_very_cracked_top | gf_sniffer_egg_very_cracked_top
+GF_1172 | sniffer_egg_very_cracked_west | gf_sniffer_egg_very_cracked_west
+GF_1173 | snow | gf_snow
+GF_1174 | soul_campfire_fire | gf_soul_campfire_fire
+GF_1175 | soul_campfire_log | gf_soul_campfire_log
+GF_1176 | soul_campfire_log_lit | gf_soul_campfire_log_lit
+GF_1177 | soul_fire_0 | gf_soul_fire_0
+GF_1178 | soul_fire_1 | gf_soul_fire_1
+GF_1179 | soul_fire_flame | gf_soul_fire_flame
+GF_1180 | soul_lantern | gf_soul_lantern
+GF_1181 | soul_sand | gf_soul_sand
+GF_1182 | soul_soil | gf_soul_soil
+GF_1183 | soul_torch | gf_soul_torch
+GF_1184 | spawner | gf_spawner
+GF_1185 | spawner_bottom | gf_spawner_bottom
+GF_1186 | spawner_bottom_dim | gf_spawner_bottom_dim
+GF_1187 | spawner_bottom_fire | gf_spawner_bottom_fire
+GF_1188 | spawner_bottom_soul | gf_spawner_bottom_soul
+GF_1189 | spawner_top | gf_spawner_top
+GF_1190 | sponge | gf_sponge
+GF_1191 | spore_blossom | gf_spore_blossom
+GF_1192 | spore_blossom_base | gf_spore_blossom_base
+GF_1193 | spruce_door_bottom | gf_spruce_door_bottom
+GF_1194 | spruce_door_top | gf_spruce_door_top
+GF_1195 | spruce_leaves | gf_spruce_leaves
+GF_1196 | spruce_log | gf_spruce_log
+GF_1197 | spruce_log_top | gf_spruce_log_top
+GF_1198 | spruce_planks | gf_spruce_planks
+GF_1199 | spruce_sapling | gf_spruce_sapling
+GF_1200 | spruce_trapdoor | gf_spruce_trapdoor
+GF_1201 | stone | gf_stone
+GF_1202 | stone_bricks | gf_stone_bricks
+GF_1203 | stonecutter_bottom | gf_stonecutter_bottom
+GF_1204 | stonecutter_saw | gf_stonecutter_saw
+GF_1205 | stonecutter_side | gf_stonecutter_side
+GF_1206 | stonecutter_top | gf_stonecutter_top
+GF_1207 | stripped_acacia_log | gf_stripped_acacia_log
+GF_1208 | stripped_acacia_log_top | gf_stripped_acacia_log_top
+GF_1209 | stripped_bamboo_block | gf_stripped_bamboo_cube
+GF_1210 | stripped_bamboo_block_top | gf_stripped_bamboo_block_top
+GF_1211 | stripped_birch_log | gf_stripped_birch_log
+GF_1212 | stripped_birch_log_top | gf_stripped_birch_log_top
+GF_1213 | stripped_cherry_log | gf_stripped_cherry_log
+GF_1214 | stripped_cherry_log_top | gf_stripped_cherry_log_top
+GF_1215 | stripped_crimson_stem | gf_stripped_crimson_stem
+GF_1216 | stripped_crimson_stem_top | gf_stripped_crimson_stem_top
+GF_1217 | stripped_dark_oak_log | gf_stripped_dark_oak_log
+GF_1218 | stripped_dark_oak_log_top | gf_stripped_dark_oak_log_top
+GF_1219 | stripped_jungle_log | gf_stripped_jungle_log
+GF_1220 | stripped_jungle_log_top | gf_stripped_jungle_log_top
+GF_1221 | stripped_mangrove_log | gf_stripped_mangrove_log
+GF_1222 | stripped_mangrove_log_top | gf_stripped_mangrove_log_top
+GF_1223 | stripped_oak_log | gf_stripped_oak_log
+GF_1224 | stripped_oak_log_top | gf_stripped_oak_log_top
+GF_1225 | stripped_pale_oak_log | gf_stripped_pale_oak_log
+GF_1226 | stripped_pale_oak_log_top | gf_stripped_pale_oak_log_top
+GF_1227 | stripped_spruce_log | gf_stripped_spruce_log
+GF_1228 | stripped_spruce_log_top | gf_stripped_spruce_log_top
+GF_1229 | stripped_warped_stem | gf_stripped_warped_stem
+GF_1230 | stripped_warped_stem_top | gf_stripped_warped_stem_top
+GF_1231 | structure_block | gf_structure_cube
+GF_1232 | structure_block_corner | gf_structure_block_corner
+GF_1233 | structure_block_corner_e | gf_structure_block_corner_e
+GF_1234 | structure_block_data | gf_structure_block_data
+GF_1235 | structure_block_data_e | gf_structure_block_data_e
+GF_1236 | structure_block_e | gf_structure_block_e
+GF_1237 | structure_block_load | gf_structure_block_load
+GF_1238 | structure_block_load_e | gf_structure_block_load_e
+GF_1239 | structure_block_save | gf_structure_block_save
+GF_1240 | structure_block_save_e | gf_structure_block_save_e
+GF_1241 | sugar_cane | gf_sugar_cane
+GF_1242 | sunflower_back | gf_sunflower_back
+GF_1243 | sunflower_bottom | gf_sunflower_bottom
+GF_1244 | sunflower_front | gf_sunflower_front
+GF_1245 | sunflower_top | gf_sunflower_top
+GF_1246 | sus_gravel | gf_sus_gravel
+GF_1247 | sus_sand | gf_sus_sand
+GF_1248 | suspicious_gravel_0 | gf_suspicious_gravel_0
+GF_1249 | suspicious_gravel_1 | gf_suspicious_gravel_1
+GF_1250 | suspicious_gravel_2 | gf_suspicious_gravel_2
+GF_1251 | suspicious_gravel_3 | gf_suspicious_gravel_3
+GF_1252 | suspicious_sand_0 | gf_suspicious_sand_0
+GF_1253 | suspicious_sand_1 | gf_suspicious_sand_1
+GF_1254 | suspicious_sand_2 | gf_suspicious_sand_2
+GF_1255 | suspicious_sand_3 | gf_suspicious_sand_3
+GF_1256 | sweet_berry_bush_stage0 | gf_sweet_berry_bush_stage0
+GF_1257 | sweet_berry_bush_stage1 | gf_sweet_berry_bush_stage1
+GF_1258 | sweet_berry_bush_stage2 | gf_sweet_berry_bush_stage2
+GF_1259 | sweet_berry_bush_stage3 | gf_sweet_berry_bush_stage3
+GF_1260 | tall_dry_grass | gf_tall_dry_grass
+GF_1261 | tall_grass_bottom | gf_tall_grass_bottom
+GF_1262 | tall_grass_top | gf_tall_grass_top
+GF_1263 | tall_seagrass_bottom | gf_tall_seagrass_bottom
+GF_1264 | tall_seagrass_emergent | gf_tall_seagrass_emergent
+GF_1265 | tall_seagrass_top | gf_tall_seagrass_top
+GF_1266 | target_side | gf_target_side
+GF_1267 | target_side_e | gf_target_side_e
+GF_1268 | target_top | gf_target_top
+GF_1269 | target_top_e | gf_target_top_e
+GF_1270 | terracotta | gf_terracotta
+GF_1271 | tie | gf_tie
+GF_1272 | tie2 | gf_tie2
+GF_1273 | tie3 | gf_tie3
+GF_1274 | tinted_glass | gf_tinted_glass
+GF_1275 | tinted_glass_seams | gf_tinted_glass_seams
+GF_1276 | tnt_bottom | gf_tnt_bottom
+GF_1277 | tnt_side | gf_tnt_side
+GF_1278 | tnt_top | gf_tnt_top
+GF_1279 | torch | gf_torch
+GF_1280 | torchflower | gf_torchflower
+GF_1281 | torchflower_crop_stage0 | gf_torchflower_crop_stage0
+GF_1282 | torchflower_crop_stage1 | gf_torchflower_crop_stage1
+GF_1283 | trial_spawner_side_active | gf_trial_spawner_side_active
+GF_1284 | trial_spawner_side_active_ominous | gf_trial_spawner_side_active_ominous
+GF_1285 | trial_spawner_side_inactive | gf_trial_spawner_side_inactive
+GF_1286 | trial_spawner_side_inactive_ominous | gf_trial_spawner_side_inactive_ominous
+GF_1287 | trial_spawner_top_ejecting_reward | gf_trial_spawner_top_ejecting_reward
+GF_1288 | trial_spawner_top_inactive | gf_trial_spawner_top_inactive
+GF_1289 | tripwire | gf_tripwire
+GF_1290 | tripwire_hook | gf_tripwire_hook
+GF_1291 | tripwire2 | gf_tripwire2
+GF_1292 | tube_coral | gf_tube_coral
+GF_1293 | tube_coral_block | gf_tube_coral_cube
+GF_1294 | tube_coral_fan | gf_tube_coral_fan
+GF_1295 | tuff | gf_tuff
+GF_1296 | tuff_bricks | gf_tuff_bricks
+GF_1297 | turtle_egg | gf_turtle_egg
+GF_1298 | turtle_egg_slightly_cracked | gf_turtle_egg_slightly_cracked
+GF_1299 | turtle_egg_very_cracked | gf_turtle_egg_very_cracked
+GF_1300 | twisting_vines | gf_twisting_vines
+GF_1301 | twisting_vines_plant | gf_twisting_vines_plant
+GF_1302 | vault_bottom_ominous | gf_vault_bottom_ominous
+GF_1303 | vault_front_ejecting | gf_vault_front_ejecting
+GF_1304 | vault_front_ejecting_ominous | gf_vault_front_ejecting_ominous
+GF_1305 | vault_front_off | gf_vault_front_off
+GF_1306 | vault_front_off_ominous | gf_vault_front_off_ominous
+GF_1307 | vault_front_on | gf_vault_front_on
+GF_1308 | vault_front_on_ominous | gf_vault_front_on_ominous
+GF_1309 | vault_side | gf_vault_side
+GF_1310 | vault_side_ominous | gf_vault_side_ominous
+GF_1311 | vault_top_ejecting_ominous | gf_vault_top_ejecting_ominous
+GF_1312 | vault_top_ominous | gf_vault_top_ominous
+GF_1313 | verdant_froglight_side | gf_verdant_froglight_side
+GF_1314 | vine | gf_vine
+GF_1315 | warped_door_bottom | gf_warped_door_bottom
+GF_1316 | warped_door_top | gf_warped_door_top
+GF_1317 | warped_fungus | gf_warped_fungus
+GF_1318 | warped_nylium | gf_warped_nylium
+GF_1319 | warped_nylium_side | gf_warped_nylium_side
+GF_1320 | warped_planks | gf_warped_planks
+GF_1321 | warped_roots | gf_warped_roots
+GF_1322 | warped_roots_pot | gf_warped_roots_pot
+GF_1323 | warped_stem | gf_warped_stem
+GF_1324 | warped_stem_top | gf_warped_stem_top
+GF_1325 | warped_stem_top_e | gf_warped_stem_top_e
+GF_1326 | warped_trapdoor | gf_warped_trapdoor
+GF_1327 | warped_wart_block | gf_warped_wart_cube
+GF_1328 | water_flow | gf_water_flow
+GF_1329 | water_overlay | gf_water_overlay
+GF_1330 | water_still | gf_water_still
+GF_1331 | waxed_chiseled_copper | gf_waxed_chiseled_copper
+GF_1332 | waxed_copper_bars | gf_waxed_copper_bars
+GF_1333 | waxed_copper_bulb | gf_waxed_copper_bulb
+GF_1334 | waxed_copper_bulb_lit | gf_waxed_copper_bulb_lit
+GF_1335 | waxed_copper_bulb_lit_powered | gf_waxed_copper_bulb_lit_powered
+GF_1336 | waxed_copper_bulb_powered | gf_waxed_copper_bulb_powered
+GF_1337 | waxed_copper_chain | gf_waxed_copper_chain
+GF_1338 | waxed_copper_door_bottom | gf_waxed_copper_door_bottom
+GF_1339 | waxed_copper_door_top | gf_waxed_copper_door_top
+GF_1340 | waxed_copper_grate | gf_waxed_copper_grate
+GF_1341 | waxed_copper_grate2 | gf_waxed_copper_grate2
+GF_1342 | waxed_copper_lantern | gf_waxed_copper_lantern
+GF_1343 | waxed_copper_trapdoor | gf_waxed_copper_trapdoor
+GF_1344 | waxed_exposed_chiseled_copper | gf_waxed_exposed_chiseled_copper
+GF_1345 | waxed_exposed_copper_bars | gf_waxed_exposed_copper_bars
+GF_1346 | waxed_exposed_copper_bulb | gf_waxed_exposed_copper_bulb
+GF_1347 | waxed_exposed_copper_bulb_lit | gf_waxed_exposed_copper_bulb_lit
+GF_1348 | waxed_exposed_copper_bulb_lit_powered | gf_waxed_exposed_copper_bulb_lit_powered
+GF_1349 | waxed_exposed_copper_bulb_powered | gf_waxed_exposed_copper_bulb_powered
+GF_1350 | waxed_exposed_copper_chain | gf_waxed_exposed_copper_chain
+GF_1351 | waxed_exposed_copper_door_bottom | gf_waxed_exposed_copper_door_bottom
+GF_1352 | waxed_exposed_copper_door_top | gf_waxed_exposed_copper_door_top
+GF_1353 | waxed_exposed_copper_grate | gf_waxed_exposed_copper_grate
+GF_1354 | waxed_exposed_copper_grate2 | gf_waxed_exposed_copper_grate2
+GF_1355 | waxed_exposed_copper_lantern | gf_waxed_exposed_copper_lantern
+GF_1356 | waxed_exposed_copper_trapdoor | gf_waxed_exposed_copper_trapdoor
+GF_1357 | waxed_exposed_lightning_rod | gf_waxed_exposed_lightning_rod
+GF_1358 | waxed_lightning_rod | gf_waxed_lightning_rod
+GF_1359 | waxed_oxidized_chiseled_copper | gf_waxed_oxidized_chiseled_copper
+GF_1360 | waxed_oxidized_copper_bars | gf_waxed_oxidized_copper_bars
+GF_1361 | waxed_oxidized_copper_bulb | gf_waxed_oxidized_copper_bulb
+GF_1362 | waxed_oxidized_copper_bulb_lit | gf_waxed_oxidized_copper_bulb_lit
+GF_1363 | waxed_oxidized_copper_bulb_lit_powered | gf_waxed_oxidized_copper_bulb_lit_powered
+GF_1364 | waxed_oxidized_copper_bulb_powered | gf_waxed_oxidized_copper_bulb_powered
+GF_1365 | waxed_oxidized_copper_chain | gf_waxed_oxidized_copper_chain
+GF_1366 | waxed_oxidized_copper_door_bottom | gf_waxed_oxidized_copper_door_bottom
+GF_1367 | waxed_oxidized_copper_door_top | gf_waxed_oxidized_copper_door_top
+GF_1368 | waxed_oxidized_copper_grate | gf_waxed_oxidized_copper_grate
+GF_1369 | waxed_oxidized_copper_grate2 | gf_waxed_oxidized_copper_grate2
+GF_1370 | waxed_oxidized_copper_lantern | gf_waxed_oxidized_copper_lantern
+GF_1371 | waxed_oxidized_copper_trapdoor | gf_waxed_oxidized_copper_trapdoor
+GF_1372 | waxed_oxidized_lightning_rod | gf_waxed_oxidized_lightning_rod
+GF_1373 | waxed_weathered_chiseled_copper | gf_waxed_weathered_chiseled_copper
+GF_1374 | waxed_weathered_copper_bars | gf_waxed_weathered_copper_bars
+GF_1375 | waxed_weathered_copper_bulb | gf_waxed_weathered_copper_bulb
+GF_1376 | waxed_weathered_copper_bulb_lit | gf_waxed_weathered_copper_bulb_lit
+GF_1377 | waxed_weathered_copper_bulb_lit_powered | gf_waxed_weathered_copper_bulb_lit_powered
+GF_1378 | waxed_weathered_copper_bulb_powered | gf_waxed_weathered_copper_bulb_powered
+GF_1379 | waxed_weathered_copper_chain | gf_waxed_weathered_copper_chain
+GF_1380 | waxed_weathered_copper_door_bottom | gf_waxed_weathered_copper_door_bottom
+GF_1381 | waxed_weathered_copper_door_top | gf_waxed_weathered_copper_door_top
+GF_1382 | waxed_weathered_copper_grate | gf_waxed_weathered_copper_grate
+GF_1383 | waxed_weathered_copper_grate2 | gf_waxed_weathered_copper_grate2
+GF_1384 | waxed_weathered_copper_lantern | gf_waxed_weathered_copper_lantern
+GF_1385 | waxed_weathered_copper_trapdoor | gf_waxed_weathered_copper_trapdoor
+GF_1386 | waxed_weathered_lightning_rod | gf_waxed_weathered_lightning_rod
+GF_1387 | weathered_chiseled_copper | gf_weathered_chiseled_copper
+GF_1388 | weathered_copper | gf_weathered_copper
+GF_1389 | weathered_copper_bars | gf_weathered_copper_bars
+GF_1390 | weathered_copper_bars_top | gf_weathered_copper_bars_top
+GF_1391 | weathered_copper_bulb | gf_weathered_copper_bulb
+GF_1392 | weathered_copper_bulb_lit | gf_weathered_copper_bulb_lit
+GF_1393 | weathered_copper_bulb_lit_powered | gf_weathered_copper_bulb_lit_powered
+GF_1394 | weathered_copper_bulb_lit_powered2 | gf_weathered_copper_bulb_lit_powered2
+GF_1395 | weathered_copper_bulb_lit2 | gf_weathered_copper_bulb_lit2
+GF_1396 | weathered_copper_bulb_powered | gf_weathered_copper_bulb_powered
+GF_1397 | weathered_copper_bulb_powered2 | gf_weathered_copper_bulb_powered2
+GF_1398 | weathered_copper_bulb2 | gf_weathered_copper_bulb2
+GF_1399 | weathered_copper_chain | gf_weathered_copper_chain
+GF_1400 | weathered_copper_door_bottom | gf_weathered_copper_door_bottom
+GF_1401 | weathered_copper_door_top | gf_weathered_copper_door_top
+GF_1402 | weathered_copper_grate | gf_weathered_copper_grate
+GF_1403 | weathered_copper_grate2 | gf_weathered_copper_grate2
+GF_1404 | weathered_copper_lantern | gf_weathered_copper_lantern
+GF_1405 | weathered_copper_trapdoor | gf_weathered_copper_trapdoor
+GF_1406 | weathered_cut_copper | gf_weathered_cut_copper
+GF_1407 | weathered_lightning_rod | gf_weathered_lightning_rod
+GF_1408 | weeping_vines | gf_weeping_vines
+GF_1409 | weeping_vines_plant | gf_weeping_vines_plant
+GF_1410 | wet_sponge | gf_wet_sponge
+GF_1411 | wheat_stage0 | gf_wheat_stage0
+GF_1412 | wheat_stage1 | gf_wheat_stage1
+GF_1413 | wheat_stage2 | gf_wheat_stage2
+GF_1414 | wheat_stage3 | gf_wheat_stage3
+GF_1415 | wheat_stage4 | gf_wheat_stage4
+GF_1416 | wheat_stage5 | gf_wheat_stage5
+GF_1417 | wheat_stage6 | gf_wheat_stage6
+GF_1418 | wheat_stage7 | gf_wheat_stage7
+GF_1419 | white_candle | gf_white_candle
+GF_1420 | white_candle_lit | gf_white_candle_lit
+GF_1421 | white_concrete | gf_white_concrete
+GF_1422 | white_concrete_powder | gf_white_concrete_powder
+GF_1423 | white_glazed_terracotta | gf_white_glazed_terracotta
+GF_1424 | white_shulker_box | gf_white_shulker_box
+GF_1425 | white_stained_glass | gf_white_stained_glass
+GF_1426 | white_stained_glass_pane_top | gf_white_stained_glass_pane_top
+GF_1427 | white_stained_glass_seams | gf_white_stained_glass_seams
+GF_1428 | white_terracotta | gf_white_terracotta
+GF_1429 | white_tulip | gf_white_tulip
+GF_1430 | white_wool | gf_white_wool
+GF_1431 | wildflowers | gf_wildflowers
+GF_1432 | wildflowers_stem | gf_wildflowers_stem
+GF_1433 | wither_rose | gf_wither_rose
+GF_1434 | yellow_candle | gf_yellow_candle
+GF_1435 | yellow_candle_lit | gf_yellow_candle_lit
+GF_1436 | yellow_concrete | gf_yellow_concrete
+GF_1437 | yellow_concrete_powder | gf_yellow_concrete_powder
+GF_1438 | yellow_glazed_terracotta | gf_yellow_glazed_terracotta
+GF_1439 | yellow_shulker_box | gf_yellow_shulker_box
+GF_1440 | yellow_stained_glass | gf_yellow_stained_glass
+GF_1441 | yellow_stained_glass_pane_top | gf_yellow_stained_glass_pane_top
+GF_1442 | yellow_stained_glass_seams | gf_yellow_stained_glass_seams
+GF_1443 | yellow_terracotta | gf_yellow_terracotta
+GF_1444 | yellow_wool | gf_yellow_wool
